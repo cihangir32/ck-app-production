@@ -35,7 +35,21 @@
       "localizedDescription": "Aramat.",
       "iconURL": "https://cihangir32.github.io/ios-apps/icons/aramat.png",
       "tintColor": "#1D2D35",
-      "versions": []
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "1.4",
+          "date": "2026-12-11T15:00:43.015Z",
+          "localizedDescription": "• iOS: versie zichtbaar in Instellingen\n   – Onderaan Instellingen staat nu de versie van de app (dezelfde als op Telegram en in Flare Store)",
+          "downloadURL": "https://github.com/cihangir32/ios-apps/releases/download/Aramat-1.4/Aramat-1.4.ipa",
+          "size": 3581108
+        }
+      ],
+      "version": "1.4",
+      "versionDate": "2026-12-11T15:00:43.015Z",
+      "versionDescription": "• iOS: versie zichtbaar in Instellingen\n   – Onderaan Instellingen staat nu de versie van de app (dezelfde als op Telegram en in Flare Store)",
+      "downloadURL": "https://github.com/cihangir32/ios-apps/releases/download/Aramat-1.4/Aramat-1.4.ipa",
+      "size": 3581108
     },
     {
       "name": "GymMaat",
