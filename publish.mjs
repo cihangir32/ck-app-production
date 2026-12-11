@@ -34,6 +34,8 @@ function main() {
   if (!app || !ipa || !/^\d+(\.\d+)+$/.test(version ?? '')) throw new Error('Gebruik: --app <naam> --ipa <pad> --version <1.5>');
   const notes = arg('notes-file') ? readFileSync(arg('notes-file'), 'utf8').trim() : '';
   const file = 'apps.json';
+  const git = (...a) => execFileSync('git', ['-C', here, ...a], { stdio: 'inherit' });
+  git('pull', '-q', '--rebase'); // the newest apps.json, before it is changed
   const source = JSON.parse(readFileSync(join(here, file), 'utf8'));
   const name = source.apps.find((a) => a.name.toLowerCase() === app.toLowerCase())?.name ?? app;
   const tag = `${name}-${version}`;
@@ -58,8 +60,6 @@ function main() {
     rmSync(dir, { recursive: true, force: true });
   }
   writeFileSync(join(here, file), JSON.stringify(source, null, 2) + '\n');
-  const git = (...a) => execFileSync('git', ['-C', here, ...a], { stdio: 'inherit' });
-  git('pull', '-q', '--rebase');
   git('add', file);
   git('commit', '-q', '-m', `${name} ${version}`);
   git('push', '-q');
