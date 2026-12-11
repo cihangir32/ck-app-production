@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.6",
+          "buildVersion": "1.6",
+          "date": "2026-12-11T19:12:22.143Z",
+          "localizedDescription": "- iOS: çarpı-soorten als lijst onder elkaar, zoals de leerlingen",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.6/KTS-1.6.ipa",
+          "size": 15177781
+        },
+        {
           "version": "1.5",
           "buildVersion": "1.5",
           "date": "2026-12-11T15:27:33.121Z",
@@ -30,11 +38,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.5",
-      "versionDate": "2026-12-11T15:27:33.121Z",
-      "versionDescription": "- iOS: nieuwe bundle-id ck.production.kts\n- Flare Store-bron heet nu ck-app-production\n- iOS-build: IPA ook in de Flare Store-bron (ios-apps)",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.5/KTS-1.5.ipa",
-      "size": 15179461
+      "version": "1.6",
+      "versionDate": "2026-12-11T19:12:22.143Z",
+      "versionDescription": "- iOS: çarpı-soorten als lijst onder elkaar, zoals de leerlingen",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.6/KTS-1.6.ipa",
+      "size": 15177781
     },
     {
       "name": "Aramat",
