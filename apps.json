@@ -62,26 +62,12 @@
     },
     {
       "name": "Magister Takibi",
-      "bundleIdentifier": "nl.magistertakibi.app",
+      "bundleIdentifier": "ck.production.magistertakibi",
       "developerName": "CK APP PRODUCTION",
       "localizedDescription": "Magister Takibi.",
       "iconURL": "https://cihangir32.github.io/ck-app-production/icons/magister-takibi.png",
       "tintColor": "#1D2D35",
-      "versions": [
-        {
-          "version": "2.0.6",
-          "buildVersion": "63",
-          "date": "2026-12-11T15:17:33.755Z",
-          "localizedDescription": "- Magister Takibi iOS 2.0.6",
-          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/MagisterTakibi-2.0.6/MagisterTakibi-2.0.6.ipa",
-          "size": 558342
-        }
-      ],
-      "version": "2.0.6",
-      "versionDate": "2026-12-11T15:17:33.755Z",
-      "versionDescription": "- Magister Takibi iOS 2.0.6",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/MagisterTakibi-2.0.6/MagisterTakibi-2.0.6.ipa",
-      "size": 558342
+      "versions": []
     }
   ],
   "news": []
