@@ -1,8 +1,8 @@
 {
   "name": "CK APP PRODUCTION",
-  "identifier": "io.github.cihangir32.ios-apps",
-  "sourceURL": "https://cihangir32.github.io/ios-apps/apps.json",
-  "iconURL": "https://cihangir32.github.io/ios-apps/icons/ck-app-production.jpg",
+  "identifier": "io.github.cihangir32.ck-app-production",
+  "sourceURL": "https://cihangir32.github.io/ck-app-production/apps.json",
+  "iconURL": "https://cihangir32.github.io/ck-app-production/icons/ck-app-production.jpg",
   "apps": [
     {
       "name": "KTS",
@@ -10,7 +10,7 @@
       "developerName": "CK APP PRODUCTION",
       "subtitle": "Keyfiyet Takip Sistemi",
       "localizedDescription": "Keyfiyet Takip Sistemi.",
-      "iconURL": "https://cihangir32.github.io/ios-apps/icons/kts.png",
+      "iconURL": "https://cihangir32.github.io/ck-app-production/icons/kts.png",
       "tintColor": "#1D2D35",
       "versions": [
         {
@@ -18,14 +18,14 @@
           "buildVersion": "1.4",
           "date": "2026-12-11T14:58:20.087Z",
           "localizedDescription": "- Sınav haftası: Beklenti ve sonuç (sterren naast het cijfer)\n- Ana sayfa: sterren lopen niet meer de rechterkolom in, toetsweek-knop vooraan",
-          "downloadURL": "https://github.com/cihangir32/ios-apps/releases/download/KTS-1.4/KTS-1.4.ipa",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.4/KTS-1.4.ipa",
           "size": 15179464
         }
       ],
       "version": "1.4",
       "versionDate": "2026-12-11T14:58:20.087Z",
       "versionDescription": "- Sınav haftası: Beklenti ve sonuç (sterren naast het cijfer)\n- Ana sayfa: sterren lopen niet meer de rechterkolom in, toetsweek-knop vooraan",
-      "downloadURL": "https://github.com/cihangir32/ios-apps/releases/download/KTS-1.4/KTS-1.4.ipa",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.4/KTS-1.4.ipa",
       "size": 15179464
     },
     {
@@ -33,7 +33,7 @@
       "bundleIdentifier": "nl.cio.aramat",
       "developerName": "CK APP PRODUCTION",
       "localizedDescription": "Aramat.",
-      "iconURL": "https://cihangir32.github.io/ios-apps/icons/aramat.png",
+      "iconURL": "https://cihangir32.github.io/ck-app-production/icons/aramat.png",
       "tintColor": "#1D2D35",
       "versions": [
         {
@@ -41,14 +41,14 @@
           "buildVersion": "1.4",
           "date": "2026-12-11T15:00:43.015Z",
           "localizedDescription": "• iOS: versie zichtbaar in Instellingen\n   – Onderaan Instellingen staat nu de versie van de app (dezelfde als op Telegram en in Flare Store)",
-          "downloadURL": "https://github.com/cihangir32/ios-apps/releases/download/Aramat-1.4/Aramat-1.4.ipa",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.4/Aramat-1.4.ipa",
           "size": 3581108
         }
       ],
       "version": "1.4",
       "versionDate": "2026-12-11T15:00:43.015Z",
       "versionDescription": "• iOS: versie zichtbaar in Instellingen\n   – Onderaan Instellingen staat nu de versie van de app (dezelfde als op Telegram en in Flare Store)",
-      "downloadURL": "https://github.com/cihangir32/ios-apps/releases/download/Aramat-1.4/Aramat-1.4.ipa",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.4/Aramat-1.4.ipa",
       "size": 3581108
     },
     {
@@ -56,7 +56,7 @@
       "bundleIdentifier": "com.gymmaat.ios",
       "developerName": "CK APP PRODUCTION",
       "localizedDescription": "GymMaat.",
-      "iconURL": "https://cihangir32.github.io/ios-apps/icons/gymmaat.png",
+      "iconURL": "https://cihangir32.github.io/ck-app-production/icons/gymmaat.png",
       "tintColor": "#1D2D35",
       "versions": []
     }

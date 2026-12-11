@@ -10,7 +10,7 @@ import { dirname, join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 
-const REPO = 'cihangir32/ios-apps';
+const REPO = 'cihangir32/ck-app-production';
 const here = dirname(fileURLToPath(import.meta.url));
 
 /** apps.json with this version on top of the app (also in the old top-level fields some stores read). */
@@ -49,7 +49,7 @@ function main() {
   };
   addVersion(source, name, entry); // throws before anything is uploaded
 
-  const dir = mkdtempSync(join(tmpdir(), 'ios-apps-'));
+  const dir = mkdtempSync(join(tmpdir(), 'ck-app-production-'));
   try {
     const asset = join(dir, `${tag}.ipa`);
     copyFileSync(ipa, asset);
