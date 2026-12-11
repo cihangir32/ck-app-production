@@ -76,6 +76,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.1",
+          "buildVersion": "success",
+          "date": "2026-12-11T17:54:36.536Z",
+          "localizedDescription": "- Boodschappenlijst online per account: producten, maaltijden, foto's en je lopende lijst worden in je account opgeslagen, dus je houdt ze bij een nieuwe installatie of op een andere iPhone.\n- Afvinken in de winkel zonder bereik wordt bijgewerkt zodra je weer online bent.\n- Het buildnummer in de app klopt nu ook (dit is 1.1, build 23).",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/GymMaat-1.1/GymMaat-1.1.ipa",
+          "size": 11996821
+        },
+        {
           "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-11T16:00:44.232Z",
@@ -84,11 +92,11 @@
           "size": 11992665
         }
       ],
-      "version": "1.0",
-      "versionDate": "2026-12-11T16:00:44.232Z",
-      "versionDescription": "- Versienummers beginnen opnieuw bij 1.0. De versie staat in de app onder Account en is dezelfde als hier en in de Flare Store.\n- Nieuwe app-id (ck.production.gymmaat): deze versie komt als nieuwe app naast de oude. Log opnieuw in en verwijder daarna de oude GymMaat.\n- CioGPT: de kalender staat onder de grafiek, en er is een nieuwe tab Shopping met producten, maaltijden en een boodschappenlijst in je Dynamic Island.\n- Let op: in 1.0 staat de boodschappenlijst nog alleen op je telefoon. Vanaf 1.1 wordt hij online per account opgeslagen.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/GymMaat-1.0/GymMaat-1.0.ipa",
-      "size": 11992665
+      "version": "1.1",
+      "versionDate": "2026-12-11T17:54:36.536Z",
+      "versionDescription": "- Boodschappenlijst online per account: producten, maaltijden, foto's en je lopende lijst worden in je account opgeslagen, dus je houdt ze bij een nieuwe installatie of op een andere iPhone.\n- Afvinken in de winkel zonder bereik wordt bijgewerkt zodra je weer online bent.\n- Het buildnummer in de app klopt nu ook (dit is 1.1, build 23).",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/GymMaat-1.1/GymMaat-1.1.ipa",
+      "size": 11996821
     },
     {
       "name": "Magister Takibi",
