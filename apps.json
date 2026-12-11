@@ -6,7 +6,7 @@
   "apps": [
     {
       "name": "KTS",
-      "bundleIdentifier": "nl.venlosaray.kts",
+      "bundleIdentifier": "ck.production.kts",
       "developerName": "CK APP PRODUCTION",
       "subtitle": "Keyfiyet Takip Sistemi",
       "localizedDescription": "Keyfiyet Takip Sistemi.",
@@ -30,7 +30,7 @@
     },
     {
       "name": "Aramat",
-      "bundleIdentifier": "nl.cio.aramat",
+      "bundleIdentifier": "ck.production.aramat",
       "developerName": "CK APP PRODUCTION",
       "localizedDescription": "Aramat.",
       "iconURL": "https://cihangir32.github.io/ck-app-production/icons/aramat.png",
