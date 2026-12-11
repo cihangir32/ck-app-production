@@ -2,7 +2,7 @@
 // the IPA goes up as a GitHub Release named <App>-<version> with <App>-<version>.ipa, and apps.json
 // gets the version on top. The version must be the one inside the app (CFBundleShortVersionString),
 // otherwise the store keeps offering an update.
-//   node publish.mjs --app KTS --ipa C:\path\KTS.ipa --version 1.5 [--notes-file notes.txt]
+//   node publish.mjs --app KTS --ipa C:\path\KTS.ipa --version 1.5 [--build 27] [--notes-file notes.txt]
 // The build/Telegram scripts of KTS, Aramat and GymMaat call this after a successful send.
 import { copyFileSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -41,7 +41,7 @@ function main() {
   const tag = `${name}-${version}`;
   const entry = {
     version,
-    buildVersion: version,
+    buildVersion: arg('build') ?? version, // GymMaat: CFBundleVersion is the CI run number
     date: new Date().toISOString(),
     localizedDescription: notes || `${name} ${version}`,
     downloadURL: `https://github.com/${REPO}/releases/download/${tag}/${tag}.ipa`,

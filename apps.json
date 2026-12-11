@@ -53,7 +53,7 @@
     },
     {
       "name": "GymMaat",
-      "bundleIdentifier": "com.gymmaat.ios",
+      "bundleIdentifier": "ck.production.gymmaat",
       "developerName": "CK APP PRODUCTION",
       "localizedDescription": "GymMaat.",
       "iconURL": "https://cihangir32.github.io/ck-app-production/icons/gymmaat.png",
