@@ -1,0 +1,37 @@
+{
+  "name": "CK Apps",
+  "identifier": "io.github.cihangir32.ios-apps",
+  "sourceURL": "https://cihangir32.github.io/ios-apps/apps.json",
+  "iconURL": "https://cihangir32.github.io/ios-apps/icons/kts.png",
+  "apps": [
+    {
+      "name": "KTS",
+      "bundleIdentifier": "nl.venlosaray.kts",
+      "developerName": "CK",
+      "subtitle": "Keyfiyet Takip Sistemi",
+      "localizedDescription": "Keyfiyet Takip Sistemi.",
+      "iconURL": "https://cihangir32.github.io/ios-apps/icons/kts.png",
+      "tintColor": "#1D2D35",
+      "versions": []
+    },
+    {
+      "name": "Aramat",
+      "bundleIdentifier": "nl.cio.aramat",
+      "developerName": "CK",
+      "localizedDescription": "Aramat.",
+      "iconURL": "https://cihangir32.github.io/ios-apps/icons/aramat.png",
+      "tintColor": "#1D2D35",
+      "versions": []
+    },
+    {
+      "name": "GymMaat",
+      "bundleIdentifier": "com.gymmaat.ios",
+      "developerName": "CK",
+      "localizedDescription": "GymMaat.",
+      "iconURL": "https://cihangir32.github.io/ios-apps/icons/gymmaat.png",
+      "tintColor": "#1D2D35",
+      "versions": []
+    }
+  ],
+  "news": []
+}
