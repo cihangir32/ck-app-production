@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.7",
+          "buildVersion": "1.7",
+          "date": "2026-12-11T20:49:10.711Z",
+          "localizedDescription": "- Sınav haftası: Afsluiten bewaart alle toetsen voor Sonuç (web en iOS)",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.7/KTS-1.7.ipa",
+          "size": 15190896
+        },
+        {
           "version": "1.6",
           "buildVersion": "1.6",
           "date": "2026-12-11T19:12:22.143Z",
@@ -38,11 +46,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.6",
-      "versionDate": "2026-12-11T19:12:22.143Z",
-      "versionDescription": "- iOS: çarpı-soorten als lijst onder elkaar, zoals de leerlingen",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.6/KTS-1.6.ipa",
-      "size": 15177781
+      "version": "1.7",
+      "versionDate": "2026-12-11T20:49:10.711Z",
+      "versionDescription": "- Sınav haftası: Afsluiten bewaart alle toetsen voor Sonuç (web en iOS)",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.7/KTS-1.7.ipa",
+      "size": 15190896
     },
     {
       "name": "Aramat",
