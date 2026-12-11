@@ -1,4 +1,4 @@
-# iOS-apps van CK
+# CK APP PRODUCTION
 
 Bron (source) voor Flare Store, AltStore en SideStore. Voeg deze link één keer toe als bron/repository:
 
