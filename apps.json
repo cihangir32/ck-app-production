@@ -45,6 +45,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.5",
+          "buildVersion": "1.5",
+          "date": "2026-12-11T15:27:49.094Z",
+          "localizedDescription": "• iOS: nieuwe bundle-id ck.production.aramat\n   – Aramat heeft een nieuwe app-id (ck.production.aramat): deze versie komt als nieuwe app naast de oude. Bewaard en geschiedenis gaan niet mee; verwijder de oude Aramat pas als je die niet meer nodig hebt.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.5/Aramat-1.5.ipa",
+          "size": 3581115
+        },
+        {
           "version": "1.4",
           "buildVersion": "1.4",
           "date": "2026-12-11T15:00:43.015Z",
@@ -53,11 +61,11 @@
           "size": 3581108
         }
       ],
-      "version": "1.4",
-      "versionDate": "2026-12-11T15:00:43.015Z",
-      "versionDescription": "• iOS: versie zichtbaar in Instellingen\n   – Onderaan Instellingen staat nu de versie van de app (dezelfde als op Telegram en in Flare Store)",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.4/Aramat-1.4.ipa",
-      "size": 3581108
+      "version": "1.5",
+      "versionDate": "2026-12-11T15:27:49.094Z",
+      "versionDescription": "• iOS: nieuwe bundle-id ck.production.aramat\n   – Aramat heeft een nieuwe app-id (ck.production.aramat): deze versie komt als nieuwe app naast de oude. Bewaard en geschiedenis gaan niet mee; verwijder de oude Aramat pas als je die niet meer nodig hebt.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.5/Aramat-1.5.ipa",
+      "size": 3581115
     },
     {
       "name": "GymMaat",
