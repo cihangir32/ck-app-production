@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.5",
+          "buildVersion": "1.5",
+          "date": "2026-12-11T15:27:33.121Z",
+          "localizedDescription": "- iOS: nieuwe bundle-id ck.production.kts\n- Flare Store-bron heet nu ck-app-production\n- iOS-build: IPA ook in de Flare Store-bron (ios-apps)",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.5/KTS-1.5.ipa",
+          "size": 15179461
+        },
+        {
           "version": "1.4",
           "buildVersion": "1.4",
           "date": "2026-12-11T14:58:20.087Z",
@@ -22,11 +30,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.4",
-      "versionDate": "2026-12-11T14:58:20.087Z",
-      "versionDescription": "- Sınav haftası: Beklenti ve sonuç (sterren naast het cijfer)\n- Ana sayfa: sterren lopen niet meer de rechterkolom in, toetsweek-knop vooraan",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.4/KTS-1.4.ipa",
-      "size": 15179464
+      "version": "1.5",
+      "versionDate": "2026-12-11T15:27:33.121Z",
+      "versionDescription": "- iOS: nieuwe bundle-id ck.production.kts\n- Flare Store-bron heet nu ck-app-production\n- iOS-build: IPA ook in de Flare Store-bron (ios-apps)",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.5/KTS-1.5.ipa",
+      "size": 15179461
     },
     {
       "name": "Aramat",
