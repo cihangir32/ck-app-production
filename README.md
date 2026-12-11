@@ -4,7 +4,7 @@ Bron (source) voor Flare Store, AltStore en SideStore. Voeg deze link één keer
 
     https://cihangir32.github.io/ck-app-production/apps.json
 
-Daarna zie je in de store elke nieuwe versie van KTS, Aramat en GymMaat en update je met één tik.
+Daarna zie je in de store elke nieuwe versie van KTS, Aramat, GymMaat en Magister Takibi en update je met één tik.
 
 ## Hoe een versie erin komt
 

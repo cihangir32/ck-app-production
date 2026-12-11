@@ -3,7 +3,7 @@
 // gets the version on top. The version must be the one inside the app (CFBundleShortVersionString),
 // otherwise the store keeps offering an update.
 //   node publish.mjs --app KTS --ipa C:\path\KTS.ipa --version 1.5 [--build 27] [--notes-file notes.txt]
-// The build/Telegram scripts of KTS, Aramat and GymMaat call this after a successful send.
+// The build/Telegram scripts of KTS, Aramat, GymMaat and Magister Takibi call this after a successful send.
 import { copyFileSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
@@ -38,7 +38,7 @@ function main() {
   git('pull', '-q', '--rebase'); // the newest apps.json, before it is changed
   const source = JSON.parse(readFileSync(join(here, file), 'utf8'));
   const name = source.apps.find((a) => a.name.toLowerCase() === app.toLowerCase())?.name ?? app;
-  const tag = `${name}-${version}`;
+  const tag = `${name.replace(/\s+/g, '')}-${version}`; // MagisterTakibi-2.0.6: no spaces in a tag or file name
   const entry = {
     version,
     buildVersion: arg('build') ?? version, // GymMaat: CFBundleVersion is the CI run number

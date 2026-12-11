@@ -59,6 +59,15 @@
       "iconURL": "https://cihangir32.github.io/ck-app-production/icons/gymmaat.png",
       "tintColor": "#1D2D35",
       "versions": []
+    },
+    {
+      "name": "Magister Takibi",
+      "bundleIdentifier": "nl.magistertakibi.app",
+      "developerName": "CK APP PRODUCTION",
+      "localizedDescription": "Magister Takibi.",
+      "iconURL": "https://cihangir32.github.io/ck-app-production/icons/magister-takibi.png",
+      "tintColor": "#1D2D35",
+      "versions": []
     }
   ],
   "news": []
