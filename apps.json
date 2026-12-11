@@ -77,7 +77,7 @@
       "versions": [
         {
           "version": "1.1",
-          "buildVersion": "success",
+          "buildVersion": "23",
           "date": "2026-12-11T17:54:36.536Z",
           "localizedDescription": "- Boodschappenlijst online per account: producten, maaltijden, foto's en je lopende lijst worden in je account opgeslagen, dus je houdt ze bij een nieuwe installatie of op een andere iPhone.\n- Afvinken in de winkel zonder bereik wordt bijgewerkt zodra je weer online bent.\n- Het buildnummer in de app klopt nu ook (dit is 1.1, build 23).",
           "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/GymMaat-1.1/GymMaat-1.1.ipa",
