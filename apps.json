@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.8",
+          "buildVersion": "1.8",
+          "date": "2026-12-14T21:47:59.695Z",
+          "localizedDescription": "- iOS: ekmekçi vast, goedkeur-vakje zoals web, snel een çarpı geven\n- CLAUDE.md: samenwerken via branch FD-iOS, live zetten zonder Actions",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.8/KTS-1.8.ipa",
+          "size": 15222998
+        },
+        {
           "version": "1.7",
           "buildVersion": "1.7",
           "date": "2026-12-11T20:49:10.711Z",
@@ -46,11 +54,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.7",
-      "versionDate": "2026-12-11T20:49:10.711Z",
-      "versionDescription": "- Sınav haftası: Afsluiten bewaart alle toetsen voor Sonuç (web en iOS)",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.7/KTS-1.7.ipa",
-      "size": 15190896
+      "version": "1.8",
+      "versionDate": "2026-12-14T21:47:59.695Z",
+      "versionDescription": "- iOS: ekmekçi vast, goedkeur-vakje zoals web, snel een çarpı geven\n- CLAUDE.md: samenwerken via branch FD-iOS, live zetten zonder Actions",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.8/KTS-1.8.ipa",
+      "size": 15222998
     },
     {
       "name": "Aramat",
