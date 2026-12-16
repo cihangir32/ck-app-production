@@ -144,6 +144,16 @@
       "versionDescription": "- iOS: bundle-ID ck.production.magistertakibi (zoals GymMaat)",
       "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/MagisterTakibi-2.0.7/MagisterTakibi-2.0.7.ipa",
       "size": 558347
+    },
+    {
+      "name": "Kartalmat",
+      "bundleIdentifier": "ck.production.kartalmat",
+      "developerName": "CK APP PRODUCTION",
+      "subtitle": "Multi-Platform Media Viewer",
+      "localizedDescription": "TikTok, Instagram en X bekijken zonder algoritmische feeds of inlogplicht.",
+      "iconURL": "https://cihangir32.github.io/ck-app-production/icons/kartalmat.png",
+      "tintColor": "#080808",
+      "versions": []
     }
   ],
   "news": []
