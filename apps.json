@@ -155,6 +155,14 @@
       "tintColor": "#080808",
       "versions": [
         {
+          "version": "1.1",
+          "buildVersion": "1.1",
+          "date": "2026-12-17T05:48:22.588Z",
+          "localizedDescription": "• Volledig scherm, bewaren in Foto's en extra gebruiksgemak\n   – Volledig scherm voor video's en foto's (inclusief standaard iOS AVPlayerViewController met Picture-in-Picture en afspeelsnelheid)\n   – Foto's inzoomen (knijpen en dubbeltikken) en vegen door carrousels op volledig scherm\n   – Video's en foto's met één tik opslaan in je Foto's-app\n   – Schakelaar om video's automatisch te herhalen (loop aan/uit)\n   – Omlaag trekken om een profiel te vernieuwen en lang indrukken op tegels om links te kopiëren, delen of in de originele app te openen",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.1/Kartalmat-1.1.ipa",
+          "size": 698567
+        },
+        {
           "version": "1.0",
           "buildVersion": "1.0",
           "date": "2026-12-16T16:11:25.598Z",
@@ -163,11 +171,11 @@
           "size": 616295
         }
       ],
-      "version": "1.0",
-      "versionDate": "2026-12-16T16:11:25.598Z",
-      "versionDescription": "• Eerste release van Kartalmat (1.0)\n   – Multi-platform media viewer voor TikTok, Instagram en X zonder feeds of account\n   – iOS Share Extension (Open in Kartalmat) voor directe links vanuit WhatsApp en Safari\n   – Zwart-wit Siyah-Beyaz thema met lokaal gevolgde profielen, 3-koloms grid, foto-carrousel en AVPlayer\n   – Self-hosted FastAPI backend met HTTP Range-streaming proxy en No-Logs privacymodus",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.0/Kartalmat-1.0.ipa",
-      "size": 616295
+      "version": "1.1",
+      "versionDate": "2026-12-17T05:48:22.588Z",
+      "versionDescription": "• Volledig scherm, bewaren in Foto's en extra gebruiksgemak\n   – Volledig scherm voor video's en foto's (inclusief standaard iOS AVPlayerViewController met Picture-in-Picture en afspeelsnelheid)\n   – Foto's inzoomen (knijpen en dubbeltikken) en vegen door carrousels op volledig scherm\n   – Video's en foto's met één tik opslaan in je Foto's-app\n   – Schakelaar om video's automatisch te herhalen (loop aan/uit)\n   – Omlaag trekken om een profiel te vernieuwen en lang indrukken op tegels om links te kopiëren, delen of in de originele app te openen",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.1/Kartalmat-1.1.ipa",
+      "size": 698567
     }
   ],
   "news": []
