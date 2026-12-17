@@ -77,6 +77,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.8",
+          "buildVersion": "1.8",
+          "date": "2026-12-17T13:15:31.066Z",
+          "localizedDescription": "• iOS: koppelen via Tailscale duidelijker\n   – Bij koppelen kun je ook het Tailscale-adres (100.x) van de pc intypen; uitleg onder het adresveld\n   – Een geplakt adres met http:// of :8765 werkt ook bij koppelen",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.8/Aramat-1.8.ipa",
+          "size": 3581652
+        },
+        {
           "version": "1.7",
           "buildVersion": "1.7",
           "date": "2026-12-17T13:05:34.356Z",
@@ -109,11 +117,11 @@
           "size": 3581108
         }
       ],
-      "version": "1.7",
-      "versionDate": "2026-12-17T13:05:34.356Z",
-      "versionDescription": "• iOS: Tailscale-adres werkt weer\n   – Verbinden via Tailscale (100.x) werd door iOS geweigerd (alleen https); nu toegestaan",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.7/Aramat-1.7.ipa",
-      "size": 3581452
+      "version": "1.8",
+      "versionDate": "2026-12-17T13:15:31.066Z",
+      "versionDescription": "• iOS: koppelen via Tailscale duidelijker\n   – Bij koppelen kun je ook het Tailscale-adres (100.x) van de pc intypen; uitleg onder het adresveld\n   – Een geplakt adres met http:// of :8765 werkt ook bij koppelen",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.8/Aramat-1.8.ipa",
+      "size": 3581652
     },
     {
       "name": "GymMaat",
