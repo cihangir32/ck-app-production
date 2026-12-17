@@ -77,6 +77,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.7",
+          "buildVersion": "1.7",
+          "date": "2026-12-17T13:05:34.356Z",
+          "localizedDescription": "• iOS: Tailscale-adres werkt weer\n   – Verbinden via Tailscale (100.x) werd door iOS geweigerd (alleen https); nu toegestaan",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.7/Aramat-1.7.ipa",
+          "size": 3581452
+        },
+        {
           "version": "1.6",
           "buildVersion": "1.6",
           "date": "2026-12-17T13:03:10.260Z",
@@ -101,11 +109,11 @@
           "size": 3581108
         }
       ],
-      "version": "1.6",
-      "versionDate": "2026-12-17T13:03:10.260Z",
-      "versionDescription": "• iOS: adres toevoegen accepteert ook http:// en :8765\n   – Adres toevoegen haalt http://, poort en spaties zelf weg\n   – Langer wachten op een Tailscale-adres (15 s) en de echte foutreden in de melding",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.6/Aramat-1.6.ipa",
-      "size": 3581499
+      "version": "1.7",
+      "versionDate": "2026-12-17T13:05:34.356Z",
+      "versionDescription": "• iOS: Tailscale-adres werkt weer\n   – Verbinden via Tailscale (100.x) werd door iOS geweigerd (alleen https); nu toegestaan",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Aramat-1.7/Aramat-1.7.ipa",
+      "size": 3581452
     },
     {
       "name": "GymMaat",
