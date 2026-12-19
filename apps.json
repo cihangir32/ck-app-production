@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.12",
+          "buildVersion": "1.12",
+          "date": "2026-12-19T04:33:47.781Z",
+          "localizedDescription": "- iOS Rapor: printen via een PDF zonder marges, zodat elk A4-blad op één pagina komt en beide rapporten erin staan",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.12/KTS-1.12.ipa",
+          "size": 15342158
+        },
+        {
           "version": "1.11",
           "buildVersion": "1.11",
           "date": "2026-12-19T04:24:34.283Z",
@@ -78,11 +86,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.11",
-      "versionDate": "2026-12-19T04:24:34.283Z",
-      "versionDescription": "- iOS Rapor: printen en PDF zonder lege pagina's erachter (één pagina per A4-blad)",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.11/KTS-1.11.ipa",
-      "size": 15343868
+      "version": "1.12",
+      "versionDate": "2026-12-19T04:33:47.781Z",
+      "versionDescription": "- iOS Rapor: printen via een PDF zonder marges, zodat elk A4-blad op één pagina komt en beide rapporten erin staan",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.12/KTS-1.12.ipa",
+      "size": 15342158
     },
     {
       "name": "Aramat",
