@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.14",
+          "buildVersion": "1.14",
+          "date": "2026-12-19T05:21:55.497Z",
+          "localizedDescription": "- Sınav haftası raporu: geen wit extra blaadje meer op iOS (de schermmarge onder het laatste blad telde mee bij printen)",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.14/KTS-1.14.ipa",
+          "size": 15343169
+        },
+        {
           "version": "1.13",
           "buildVersion": "1.13",
           "date": "2026-12-19T05:08:45.739Z",
@@ -94,11 +102,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.13",
-      "versionDate": "2026-12-19T05:08:45.739Z",
-      "versionDescription": "- Sınav haftası raporu: vaste A4-bladen, past het niet dan de rijen netjes verdeeld over 2 bladen (blad 2 met eigen kop), nooit meer dan 2: dan kleiner met meer kaarten per rij (web en iOS)",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.13/KTS-1.13.ipa",
-      "size": 15343022
+      "version": "1.14",
+      "versionDate": "2026-12-19T05:21:55.497Z",
+      "versionDescription": "- Sınav haftası raporu: geen wit extra blaadje meer op iOS (de schermmarge onder het laatste blad telde mee bij printen)",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.14/KTS-1.14.ipa",
+      "size": 15343169
     },
     {
       "name": "Aramat",
