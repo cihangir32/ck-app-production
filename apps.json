@@ -227,6 +227,14 @@
       "tintColor": "#080808",
       "versions": [
         {
+          "version": "1.6",
+          "buildVersion": "1.6",
+          "date": "2026-12-19T18:43:11.400Z",
+          "localizedDescription": "• Instagram: geen onterecht \"bestaat niet\" meer\n   – Een geblokkeerd IP krijgt van Instagram soms \"niet gevonden\"; de app vraagt het dan aan de pc in plaats van dat te geloven\n• Instagram via de telefoon: als echte Safari\n   – De telefoon vraagt profielen nu op via een verborgen Instagram-pagina met je inlog-cookies, precies zoals Safari (gaf eerst \"bestaat niet\")\n   – Instellingen toont wat Instagram de telefoon het laatst antwoordde\n   – Log na deze update één keer opnieuw in bij Instagram",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.6/Kartalmat-1.6.ipa",
+          "size": 962757
+        },
+        {
           "version": "1.5",
           "buildVersion": "1.5",
           "date": "2026-12-19T18:36:51.385Z",
@@ -275,11 +283,11 @@
           "size": 616295
         }
       ],
-      "version": "1.5",
-      "versionDate": "2026-12-19T18:36:51.385Z",
-      "versionDescription": "• Instagram-profielen via de telefoon zelf\n   – De app haalt Instagram-profielen eerst zelf op, via het IP van de telefoon (onderweg: mobiele data)\n   – Lukt dat niet, dan probeert de pc het zoals voorheen\n   – Na een blokkade laat de telefoon Instagram 15 min met rust\n   – Log één keer opnieuw in bij Instagram (Instellingen) zodat ook de telefoon je account gebruikt",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.5/Kartalmat-1.5.ipa",
-      "size": 953862
+      "version": "1.6",
+      "versionDate": "2026-12-19T18:43:11.400Z",
+      "versionDescription": "• Instagram: geen onterecht \"bestaat niet\" meer\n   – Een geblokkeerd IP krijgt van Instagram soms \"niet gevonden\"; de app vraagt het dan aan de pc in plaats van dat te geloven\n• Instagram via de telefoon: als echte Safari\n   – De telefoon vraagt profielen nu op via een verborgen Instagram-pagina met je inlog-cookies, precies zoals Safari (gaf eerst \"bestaat niet\")\n   – Instellingen toont wat Instagram de telefoon het laatst antwoordde\n   – Log na deze update één keer opnieuw in bij Instagram",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.6/Kartalmat-1.6.ipa",
+      "size": 962757
     }
   ],
   "news": []
