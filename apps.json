@@ -211,6 +211,14 @@
       "tintColor": "#080808",
       "versions": [
         {
+          "version": "1.2",
+          "buildVersion": "1.2",
+          "date": "2026-12-19T05:04:40.933Z",
+          "localizedDescription": "• iOS: adres zonder poort werkt, stil opnieuw proberen, grotere beeldcache\n   – http://100.83.215.95 (zonder :8000) krijgt vanzelf de standaardpoort 8000\n   – Netwerkhaperingen en 502/503/504 worden twee keer stil opnieuw geprobeerd\n   – Beeldcache 512 MB: thumbnails en foto's laden bij terugkomen direct\n   – PLAN.md met wat gedaan is en wat nog komt\n• iOS: verbinden via Tailscale werkt\n   – http naar een Tailscale-adres (100.x) werd door iOS geblokkeerd; nu toegestaan\n• iOS: meerdere backend-adressen, snelste wordt gekozen\n   – Thuisadres en Tailscale-adres allebei toevoegen in Instellingen\n   – De app probeert alle adressen tegelijk en gebruikt het snelste dat antwoordt\n   – Opnieuw kiezen bij terugkomen in de app en als een verzoek niet aankomt\n   – Per adres te zien of het bereikbaar is en hoe snel\n• iOS: Liquid Glass\n   – Tabbalk en navigatiebalk zijn op iOS 26 echt glas (de eigen ondoorzichtige balken staan daar uit)\n   – Zoekbalk, filterknoppen, actieknoppen, meldingen en knoppen op volledig scherm van glas\n   – Tabbalk krimpt bij naar beneden scrollen\n   – Tikje bij het kiezen van een filter\n• iOS: sneller laden van beelden en profielen\n   – Eigen beeldlader: beelden op de juiste grootte, gecachet in het geheugen en op schijf (512 MB)\n   – Thumbnails van profielen en zoekresultaten worden alvast geladen\n   – Een eerder geopend profiel staat er meteen en wordt daarna ververst\n   – Lukt verversen niet (bijv. rate-limit), dan blijft de laatst geladen versie staan\n• iOS: swipen zoals Reels, Bewaard en recente zoekopdrachten\n   – Tik op een tegel: verticaal swipen door alle berichten, de volgende pagina laadt vanzelf\n   – Dubbeltik = bewaren, tik = pauzeren, knop voor geluid aan/uit (onthouden)\n   – Nieuw tabblad Bewaard; bewaren kan ook via vasthouden of de bladwijzer bovenin\n   – Recente zoekopdrachten op het startscherm\n   – Carrousel in een keer bewaren in Foto's",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.2/Kartalmat-1.2.ipa",
+          "size": 868224
+        },
+        {
           "version": "1.1",
           "buildVersion": "1.1",
           "date": "2026-12-17T05:48:22.588Z",
@@ -227,11 +235,11 @@
           "size": 616295
         }
       ],
-      "version": "1.1",
-      "versionDate": "2026-12-17T05:48:22.588Z",
-      "versionDescription": "• Volledig scherm, bewaren in Foto's en extra gebruiksgemak\n   – Volledig scherm voor video's en foto's (inclusief standaard iOS AVPlayerViewController met Picture-in-Picture en afspeelsnelheid)\n   – Foto's inzoomen (knijpen en dubbeltikken) en vegen door carrousels op volledig scherm\n   – Video's en foto's met één tik opslaan in je Foto's-app\n   – Schakelaar om video's automatisch te herhalen (loop aan/uit)\n   – Omlaag trekken om een profiel te vernieuwen en lang indrukken op tegels om links te kopiëren, delen of in de originele app te openen",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.1/Kartalmat-1.1.ipa",
-      "size": 698567
+      "version": "1.2",
+      "versionDate": "2026-12-19T05:04:40.933Z",
+      "versionDescription": "• iOS: adres zonder poort werkt, stil opnieuw proberen, grotere beeldcache\n   – http://100.83.215.95 (zonder :8000) krijgt vanzelf de standaardpoort 8000\n   – Netwerkhaperingen en 502/503/504 worden twee keer stil opnieuw geprobeerd\n   – Beeldcache 512 MB: thumbnails en foto's laden bij terugkomen direct\n   – PLAN.md met wat gedaan is en wat nog komt\n• iOS: verbinden via Tailscale werkt\n   – http naar een Tailscale-adres (100.x) werd door iOS geblokkeerd; nu toegestaan\n• iOS: meerdere backend-adressen, snelste wordt gekozen\n   – Thuisadres en Tailscale-adres allebei toevoegen in Instellingen\n   – De app probeert alle adressen tegelijk en gebruikt het snelste dat antwoordt\n   – Opnieuw kiezen bij terugkomen in de app en als een verzoek niet aankomt\n   – Per adres te zien of het bereikbaar is en hoe snel\n• iOS: Liquid Glass\n   – Tabbalk en navigatiebalk zijn op iOS 26 echt glas (de eigen ondoorzichtige balken staan daar uit)\n   – Zoekbalk, filterknoppen, actieknoppen, meldingen en knoppen op volledig scherm van glas\n   – Tabbalk krimpt bij naar beneden scrollen\n   – Tikje bij het kiezen van een filter\n• iOS: sneller laden van beelden en profielen\n   – Eigen beeldlader: beelden op de juiste grootte, gecachet in het geheugen en op schijf (512 MB)\n   – Thumbnails van profielen en zoekresultaten worden alvast geladen\n   – Een eerder geopend profiel staat er meteen en wordt daarna ververst\n   – Lukt verversen niet (bijv. rate-limit), dan blijft de laatst geladen versie staan\n• iOS: swipen zoals Reels, Bewaard en recente zoekopdrachten\n   – Tik op een tegel: verticaal swipen door alle berichten, de volgende pagina laadt vanzelf\n   – Dubbeltik = bewaren, tik = pauzeren, knop voor geluid aan/uit (onthouden)\n   – Nieuw tabblad Bewaard; bewaren kan ook via vasthouden of de bladwijzer bovenin\n   – Recente zoekopdrachten op het startscherm\n   – Carrousel in een keer bewaren in Foto's",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.2/Kartalmat-1.2.ipa",
+      "size": 868224
     }
   ],
   "news": []
