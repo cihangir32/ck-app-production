@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.11",
+          "buildVersion": "1.11",
+          "date": "2026-12-19T04:24:34.283Z",
+          "localizedDescription": "- iOS Rapor: printen en PDF zonder lege pagina's erachter (één pagina per A4-blad)",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.11/KTS-1.11.ipa",
+          "size": 15343868
+        },
+        {
           "version": "1.10",
           "buildVersion": "1.10",
           "date": "2026-12-19T03:47:22.964Z",
@@ -70,11 +78,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.10",
-      "versionDate": "2026-12-19T03:47:22.964Z",
-      "versionDescription": "- Rapor: lang rapport krimpt tot het boven de footer past, en op iOS geen lege tweede pagina bij printen (web en iOS-app)\n- iOS Rapor Oluştur: nieuw rapport zoals op het web (Okul Karnesi, Yurt Karnesi of beide, NL/TR, periode-chips, namaz uit de yoklama, sterren)\n- iOS Sınav haftası: Geçmiş opent Sonuç, leerling en toets eruit halen (ook achteraf), Rapor op A4 liggend, Plan | Sonuç als schakelaar\n- iOS Ana sayfa: knop Rapor als laatste, Genel bakış heet Okul op de telefoon; Okul: Son notlar en Yaklaşan sınavlar, Devamsızlık özeti dichtgeklapt, andere soorten klein eronder, geen legenda\n- iOS Yoklama Özet: Dagen weg, Toplam als eerste kolom, meer leerlingen kiezen, alleen Var olmayanlar\n- Yoklama Özet: öğrenci seçili kalır, karnesi altında açılır; Özel tarihler seçilebilir",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.10/KTS-1.10.ipa",
-      "size": 15339729
+      "version": "1.11",
+      "versionDate": "2026-12-19T04:24:34.283Z",
+      "versionDescription": "- iOS Rapor: printen en PDF zonder lege pagina's erachter (één pagina per A4-blad)",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.11/KTS-1.11.ipa",
+      "size": 15343868
     },
     {
       "name": "Aramat",
