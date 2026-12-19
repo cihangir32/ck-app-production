@@ -227,6 +227,14 @@
       "tintColor": "#080808",
       "versions": [
         {
+          "version": "1.5",
+          "buildVersion": "1.5",
+          "date": "2026-12-19T18:36:51.385Z",
+          "localizedDescription": "• Instagram-profielen via de telefoon zelf\n   – De app haalt Instagram-profielen eerst zelf op, via het IP van de telefoon (onderweg: mobiele data)\n   – Lukt dat niet, dan probeert de pc het zoals voorheen\n   – Na een blokkade laat de telefoon Instagram 15 min met rust\n   – Log één keer opnieuw in bij Instagram (Instellingen) zodat ook de telefoon je account gebruikt",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.5/Kartalmat-1.5.ipa",
+          "size": 953862
+        },
+        {
           "version": "1.4",
           "buildVersion": "1.4",
           "date": "2026-12-19T14:52:16.017Z",
@@ -267,11 +275,11 @@
           "size": 616295
         }
       ],
-      "version": "1.4",
-      "versionDate": "2026-12-19T14:52:16.017Z",
-      "versionDescription": "• Instagram: thuis-IP met rust laten na een blokkade\n   – Na een 429 van Instagram een half uur geen profielverzoeken meer (elk verzoek verlengt de IP-blokkade)\n   – Duidelijke melding als Instagram het thuis-IP blokkeert, ook met account\n   – Inlogknop alleen als inloggen ook echt helpt",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.4/Kartalmat-1.4.ipa",
-      "size": 942117
+      "version": "1.5",
+      "versionDate": "2026-12-19T18:36:51.385Z",
+      "versionDescription": "• Instagram-profielen via de telefoon zelf\n   – De app haalt Instagram-profielen eerst zelf op, via het IP van de telefoon (onderweg: mobiele data)\n   – Lukt dat niet, dan probeert de pc het zoals voorheen\n   – Na een blokkade laat de telefoon Instagram 15 min met rust\n   – Log één keer opnieuw in bij Instagram (Instellingen) zodat ook de telefoon je account gebruikt",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.5/Kartalmat-1.5.ipa",
+      "size": 953862
     }
   ],
   "news": []
