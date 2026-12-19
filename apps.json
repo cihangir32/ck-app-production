@@ -227,6 +227,14 @@
       "tintColor": "#080808",
       "versions": [
         {
+          "version": "1.3",
+          "buildVersion": "1.3",
+          "date": "2026-12-19T14:35:17.081Z",
+          "localizedDescription": "• Instagram met ingelogd account, spoelen in video's, links van het klembord\n   – Met KARTALMAT_IG_SESSIONID haalt de backend het hele profiel op via de feed (met Laad meer), ook privéprofielen die je volgt\n   – Schuifbalk onder elke video in de swipe-weergave: slepen om te spoelen, met tijd\n   – Gekopieerde TikTok/Instagram/X-link: balk bovenaan om hem meteen te openen\n   – Plakken zonder de melding van iOS\n   – README: Instagram-account koppelen en meerdere adressen\n• Instagram: inloggen in de app, geen sessionid meer overtypen\n   – Instellingen → Instagram → Inloggen bij Instagram: inloggen op de gewone Instagram-pagina\n   – De app stuurt alleen de sessie naar je eigen backend, die hem meteen gebruikt (geen herstart)\n   – Bij een Instagram-rate-limit of verlopen sessie staat er een knop om in te loggen\n   – Uitloggen wist de sessie van de backend",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.3/Kartalmat-1.3.ipa",
+          "size": 941937
+        },
+        {
           "version": "1.2",
           "buildVersion": "1.2",
           "date": "2026-12-19T05:04:40.933Z",
@@ -251,11 +259,11 @@
           "size": 616295
         }
       ],
-      "version": "1.2",
-      "versionDate": "2026-12-19T05:04:40.933Z",
-      "versionDescription": "• iOS: adres zonder poort werkt, stil opnieuw proberen, grotere beeldcache\n   – http://100.83.215.95 (zonder :8000) krijgt vanzelf de standaardpoort 8000\n   – Netwerkhaperingen en 502/503/504 worden twee keer stil opnieuw geprobeerd\n   – Beeldcache 512 MB: thumbnails en foto's laden bij terugkomen direct\n   – PLAN.md met wat gedaan is en wat nog komt\n• iOS: verbinden via Tailscale werkt\n   – http naar een Tailscale-adres (100.x) werd door iOS geblokkeerd; nu toegestaan\n• iOS: meerdere backend-adressen, snelste wordt gekozen\n   – Thuisadres en Tailscale-adres allebei toevoegen in Instellingen\n   – De app probeert alle adressen tegelijk en gebruikt het snelste dat antwoordt\n   – Opnieuw kiezen bij terugkomen in de app en als een verzoek niet aankomt\n   – Per adres te zien of het bereikbaar is en hoe snel\n• iOS: Liquid Glass\n   – Tabbalk en navigatiebalk zijn op iOS 26 echt glas (de eigen ondoorzichtige balken staan daar uit)\n   – Zoekbalk, filterknoppen, actieknoppen, meldingen en knoppen op volledig scherm van glas\n   – Tabbalk krimpt bij naar beneden scrollen\n   – Tikje bij het kiezen van een filter\n• iOS: sneller laden van beelden en profielen\n   – Eigen beeldlader: beelden op de juiste grootte, gecachet in het geheugen en op schijf (512 MB)\n   – Thumbnails van profielen en zoekresultaten worden alvast geladen\n   – Een eerder geopend profiel staat er meteen en wordt daarna ververst\n   – Lukt verversen niet (bijv. rate-limit), dan blijft de laatst geladen versie staan\n• iOS: swipen zoals Reels, Bewaard en recente zoekopdrachten\n   – Tik op een tegel: verticaal swipen door alle berichten, de volgende pagina laadt vanzelf\n   – Dubbeltik = bewaren, tik = pauzeren, knop voor geluid aan/uit (onthouden)\n   – Nieuw tabblad Bewaard; bewaren kan ook via vasthouden of de bladwijzer bovenin\n   – Recente zoekopdrachten op het startscherm\n   – Carrousel in een keer bewaren in Foto's",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.2/Kartalmat-1.2.ipa",
-      "size": 868224
+      "version": "1.3",
+      "versionDate": "2026-12-19T14:35:17.081Z",
+      "versionDescription": "• Instagram met ingelogd account, spoelen in video's, links van het klembord\n   – Met KARTALMAT_IG_SESSIONID haalt de backend het hele profiel op via de feed (met Laad meer), ook privéprofielen die je volgt\n   – Schuifbalk onder elke video in de swipe-weergave: slepen om te spoelen, met tijd\n   – Gekopieerde TikTok/Instagram/X-link: balk bovenaan om hem meteen te openen\n   – Plakken zonder de melding van iOS\n   – README: Instagram-account koppelen en meerdere adressen\n• Instagram: inloggen in de app, geen sessionid meer overtypen\n   – Instellingen → Instagram → Inloggen bij Instagram: inloggen op de gewone Instagram-pagina\n   – De app stuurt alleen de sessie naar je eigen backend, die hem meteen gebruikt (geen herstart)\n   – Bij een Instagram-rate-limit of verlopen sessie staat er een knop om in te loggen\n   – Uitloggen wist de sessie van de backend",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.3/Kartalmat-1.3.ipa",
+      "size": 941937
     }
   ],
   "news": []
