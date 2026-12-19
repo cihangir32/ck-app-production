@@ -227,6 +227,14 @@
       "tintColor": "#080808",
       "versions": [
         {
+          "version": "1.4",
+          "buildVersion": "1.4",
+          "date": "2026-12-19T14:52:16.017Z",
+          "localizedDescription": "• Instagram: thuis-IP met rust laten na een blokkade\n   – Na een 429 van Instagram een half uur geen profielverzoeken meer (elk verzoek verlengt de IP-blokkade)\n   – Duidelijke melding als Instagram het thuis-IP blokkeert, ook met account\n   – Inlogknop alleen als inloggen ook echt helpt",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.4/Kartalmat-1.4.ipa",
+          "size": 942117
+        },
+        {
           "version": "1.3",
           "buildVersion": "1.3",
           "date": "2026-12-19T14:35:17.081Z",
@@ -259,11 +267,11 @@
           "size": 616295
         }
       ],
-      "version": "1.3",
-      "versionDate": "2026-12-19T14:35:17.081Z",
-      "versionDescription": "• Instagram met ingelogd account, spoelen in video's, links van het klembord\n   – Met KARTALMAT_IG_SESSIONID haalt de backend het hele profiel op via de feed (met Laad meer), ook privéprofielen die je volgt\n   – Schuifbalk onder elke video in de swipe-weergave: slepen om te spoelen, met tijd\n   – Gekopieerde TikTok/Instagram/X-link: balk bovenaan om hem meteen te openen\n   – Plakken zonder de melding van iOS\n   – README: Instagram-account koppelen en meerdere adressen\n• Instagram: inloggen in de app, geen sessionid meer overtypen\n   – Instellingen → Instagram → Inloggen bij Instagram: inloggen op de gewone Instagram-pagina\n   – De app stuurt alleen de sessie naar je eigen backend, die hem meteen gebruikt (geen herstart)\n   – Bij een Instagram-rate-limit of verlopen sessie staat er een knop om in te loggen\n   – Uitloggen wist de sessie van de backend",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.3/Kartalmat-1.3.ipa",
-      "size": 941937
+      "version": "1.4",
+      "versionDate": "2026-12-19T14:52:16.017Z",
+      "versionDescription": "• Instagram: thuis-IP met rust laten na een blokkade\n   – Na een 429 van Instagram een half uur geen profielverzoeken meer (elk verzoek verlengt de IP-blokkade)\n   – Duidelijke melding als Instagram het thuis-IP blokkeert, ook met account\n   – Inlogknop alleen als inloggen ook echt helpt",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.4/Kartalmat-1.4.ipa",
+      "size": 942117
     }
   ],
   "news": []
