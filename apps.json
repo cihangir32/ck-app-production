@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.15",
+          "buildVersion": "1.15",
+          "date": "2026-12-21T05:13:42.441Z",
+          "localizedDescription": "- iOS: kolom Niveau en kolom School in Okul Overzicht te verbergen bij Voorkeuren\n- iOS: niveau en school in Okul Overzicht, leerlingpagina, Instellingen en Komisyon\n- iOS: leerjaar, niveau en school in het leerlingmodel, niveau-regels in KTSKit met tests",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.15/KTS-1.15.ipa",
+          "size": 15449470
+        },
+        {
           "version": "1.14",
           "buildVersion": "1.14",
           "date": "2026-12-19T05:21:55.497Z",
@@ -102,11 +110,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.14",
-      "versionDate": "2026-12-19T05:21:55.497Z",
-      "versionDescription": "- Sınav haftası raporu: geen wit extra blaadje meer op iOS (de schermmarge onder het laatste blad telde mee bij printen)",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.14/KTS-1.14.ipa",
-      "size": 15343169
+      "version": "1.15",
+      "versionDate": "2026-12-21T05:13:42.441Z",
+      "versionDescription": "- iOS: kolom Niveau en kolom School in Okul Overzicht te verbergen bij Voorkeuren\n- iOS: niveau en school in Okul Overzicht, leerlingpagina, Instellingen en Komisyon\n- iOS: leerjaar, niveau en school in het leerlingmodel, niveau-regels in KTSKit met tests",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.15/KTS-1.15.ipa",
+      "size": 15449470
     },
     {
       "name": "Aramat",
