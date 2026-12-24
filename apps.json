@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.17",
+          "buildVersion": "1.17",
+          "date": "2026-12-24T17:49:42.066Z",
+          "localizedDescription": "- Görev: ceza niet voor wie ziek of izinli is, web en iOS\n- Görev: yemekçiler van gisteren met één tik nog een keer (ceza)\n- Görev: yemekçi als straf nog een keer (Ceza), web en iOS\n- Giriş Çıkış: çarpı-vakje alleen bij een vergeten scan (blauwe ?), web en iOS",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.17/KTS-1.17.ipa",
+          "size": 15519494
+        },
+        {
           "version": "1.16",
           "buildVersion": "1.16",
           "date": "2026-12-21T05:56:42.909Z",
@@ -118,11 +126,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.16",
-      "versionDate": "2026-12-21T05:56:42.909Z",
-      "versionDescription": "- Update-popup: voorbeeldtabel past op de telefoon (kortere namen, bredere niveaukolom)\n- iOS: update-popup (eenmalig) en melding Belangrijk in de Inbox voor niveau en school",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.16/KTS-1.16.ipa",
-      "size": 15498438
+      "version": "1.17",
+      "versionDate": "2026-12-24T17:49:42.066Z",
+      "versionDescription": "- Görev: ceza niet voor wie ziek of izinli is, web en iOS\n- Görev: yemekçiler van gisteren met één tik nog een keer (ceza)\n- Görev: yemekçi als straf nog een keer (Ceza), web en iOS\n- Giriş Çıkış: çarpı-vakje alleen bij een vergeten scan (blauwe ?), web en iOS",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.17/KTS-1.17.ipa",
+      "size": 15519494
     },
     {
       "name": "Aramat",
