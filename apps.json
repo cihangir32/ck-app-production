@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.18",
+          "buildVersion": "1.18",
+          "date": "2026-12-24T18:35:30.684Z",
+          "localizedDescription": "- Absenties: Zonder vak zet het uur standaard op Hele dag; kopbalk schuift niet meer opzij (overflow clip), web en iOS\n- Absenties: vinkje Zonder vak (vak optioneel) en bij Voorkeuren standaard aan, web en iOS",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.18/KTS-1.18.ipa",
+          "size": 15526478
+        },
+        {
           "version": "1.17",
           "buildVersion": "1.17",
           "date": "2026-12-24T17:49:42.066Z",
@@ -126,11 +134,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.17",
-      "versionDate": "2026-12-24T17:49:42.066Z",
-      "versionDescription": "- Görev: ceza niet voor wie ziek of izinli is, web en iOS\n- Görev: yemekçiler van gisteren met één tik nog een keer (ceza)\n- Görev: yemekçi als straf nog een keer (Ceza), web en iOS\n- Giriş Çıkış: çarpı-vakje alleen bij een vergeten scan (blauwe ?), web en iOS",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.17/KTS-1.17.ipa",
-      "size": 15519494
+      "version": "1.18",
+      "versionDate": "2026-12-24T18:35:30.684Z",
+      "versionDescription": "- Absenties: Zonder vak zet het uur standaard op Hele dag; kopbalk schuift niet meer opzij (overflow clip), web en iOS\n- Absenties: vinkje Zonder vak (vak optioneel) en bij Voorkeuren standaard aan, web en iOS",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.18/KTS-1.18.ipa",
+      "size": 15526478
     },
     {
       "name": "Aramat",
