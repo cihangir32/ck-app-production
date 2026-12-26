@@ -331,6 +331,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.1",
+          "buildVersion": "1.1",
+          "date": "2026-12-26T20:59:48.740Z",
+          "localizedDescription": "Het spel zelf is helemaal vernieuwd: jij kiest, en wie slimmer speelt wint.\r\n- Elke speler heeft zijn eigen aura, te zien boven zijn hoofd\r\n- DUELS: alles staat stil, je kiest BLAUW of ROOD en ziet alle punten. Verloren? COUNTER!\r\n- MOVES: kies je hoek. De verdediger kan blokken, en daarna kiest de keeper of hij zijn move gebruikt\r\n- Geen geluk meer: dichtbij is sterker, van ver wordt je schot zwakker\r\n- Getackeld? Dan lig je 2 tellen op de grond\r\n- Uitleg in het spel (het vraagteken) en vier oefeningen\r\n- Groter veld, keepers blijven op hun plek, en jouw schot is altijd jouw goal\r\n- Alles wordt vooraf geladen, dus geen haperingen\r\nSpeel je samen? Dan moeten jullie allebei 1.1 hebben.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.1/ShtaxBall-1.1.ipa",
+          "size": 42967714
+        },
+        {
           "version": "1.0",
           "buildVersion": "1.0",
           "date": "2026-12-26T19:41:40.944Z",
@@ -339,11 +347,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.0",
-      "versionDate": "2026-12-26T19:41:40.944Z",
-      "versionDescription": "De eerste versie van Shtax Ball: voetbal met alle 9 Shtax-karakters, 3 tegen 3 en een keeper.\r\n- AFTRAP: kies je eigen team en opstelling, iedereen is even sterk\r\n- DREAM SHTRIX: je eigen club met kaarten, packs, munten en een seizoen van 20 wedstrijden\r\n- SAMEN: tegen elkaar op dezelfde wifi, met gewone teams of ieder zijn droomteam\r\n- OEFENEN: probeer alle moves en ultimates, aanvallend en verdedigend\r\n- Elke ultimate heeft een eigen filmpje met de bal\r\n- Werkt ook met een Xbox- of PlayStation-controller",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.0/ShtaxBall-1.0.ipa",
-      "size": 42934184
+      "version": "1.1",
+      "versionDate": "2026-12-26T20:59:48.740Z",
+      "versionDescription": "Het spel zelf is helemaal vernieuwd: jij kiest, en wie slimmer speelt wint.\r\n- Elke speler heeft zijn eigen aura, te zien boven zijn hoofd\r\n- DUELS: alles staat stil, je kiest BLAUW of ROOD en ziet alle punten. Verloren? COUNTER!\r\n- MOVES: kies je hoek. De verdediger kan blokken, en daarna kiest de keeper of hij zijn move gebruikt\r\n- Geen geluk meer: dichtbij is sterker, van ver wordt je schot zwakker\r\n- Getackeld? Dan lig je 2 tellen op de grond\r\n- Uitleg in het spel (het vraagteken) en vier oefeningen\r\n- Groter veld, keepers blijven op hun plek, en jouw schot is altijd jouw goal\r\n- Alles wordt vooraf geladen, dus geen haperingen\r\nSpeel je samen? Dan moeten jullie allebei 1.1 hebben.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.1/ShtaxBall-1.1.ipa",
+      "size": 42967714
     }
   ],
   "news": []
