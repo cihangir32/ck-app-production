@@ -331,6 +331,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.2",
+          "buildVersion": "1.2",
+          "date": "2026-12-26T22:22:28.086Z",
+          "localizedDescription": "Passen, de keeper en de knoppen zijn flink verbeterd:\r\n- Een PASS komt nu gewoon aan. De bal volgt je maat, en gaat er vanzelf overheen als er iemand tussen staat\r\n- Een stippellijn wijst aan wie de bal krijgt. Rood? Dan staat er iemand bij\r\n- Met de bal ben je even snel als wie je achterna zit, en na een pass heb je even rust\r\n- De bot tackelt minder snel en tikt niet meer onmenselijk snel door\r\n- Je aura loopt sneller vol, dus je haalt vaker je ULTIMATE. Na een tegendoelpunt raak je geen aura kwijt\r\n- De keeper blijft in zijn strafschopgebied en houdt de bal hoogstens 5 tellen vast\r\n- Bij je keeper en diep op je eigen helft is SCHIET nu VER WEG: een lange bal naar voren\r\n- DASH is de grote knop, met SCHIET en TACKLE erboven. Liever de oude knoppen? Kijk bij INSTELLINGEN\r\nSpeel je samen? Dan moeten jullie allebei 1.2 hebben.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.2/ShtaxBall-1.2.ipa",
+          "size": 42970180
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "1.1.1",
           "date": "2026-12-26T22:06:17.758Z",
@@ -355,11 +363,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.1.1",
-      "versionDate": "2026-12-26T22:06:17.758Z",
-      "versionDescription": "Mooier en fijner:\r\n- Na een doelpunt wordt er eindelijk echt gejuicht: de maker vliegt als een vliegtuig weg en de hele ploeg viert het. De ander baalt\r\n- Een pass ziet er nu anders uit dan een schot, en je ziet spelers de bal aannemen\r\n- De keeper staat klaar met zijn handen, en iedereen kijkt naar de bal\r\n- De bal tikt mee met je voeten, deukt in bij een trap en rekt uit als hij hard gaat\r\n- Een kring laat zien waar een hoge bal neerkomt\r\n- Je telefoon trilt bij schoten, tackles en doelpunten (uit te zetten bij INSTELLINGEN)\r\n- Ga je even uit de app, dan staat het spel op pauze\r\n- Oefenen gaat verder met het onderdeel waar je was",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.1.1/ShtaxBall-1.1.1.ipa",
-      "size": 42969775
+      "version": "1.2",
+      "versionDate": "2026-12-26T22:22:28.086Z",
+      "versionDescription": "Passen, de keeper en de knoppen zijn flink verbeterd:\r\n- Een PASS komt nu gewoon aan. De bal volgt je maat, en gaat er vanzelf overheen als er iemand tussen staat\r\n- Een stippellijn wijst aan wie de bal krijgt. Rood? Dan staat er iemand bij\r\n- Met de bal ben je even snel als wie je achterna zit, en na een pass heb je even rust\r\n- De bot tackelt minder snel en tikt niet meer onmenselijk snel door\r\n- Je aura loopt sneller vol, dus je haalt vaker je ULTIMATE. Na een tegendoelpunt raak je geen aura kwijt\r\n- De keeper blijft in zijn strafschopgebied en houdt de bal hoogstens 5 tellen vast\r\n- Bij je keeper en diep op je eigen helft is SCHIET nu VER WEG: een lange bal naar voren\r\n- DASH is de grote knop, met SCHIET en TACKLE erboven. Liever de oude knoppen? Kijk bij INSTELLINGEN\r\nSpeel je samen? Dan moeten jullie allebei 1.2 hebben.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.2/ShtaxBall-1.2.ipa",
+      "size": 42970180
     }
   ],
   "news": []
