@@ -329,7 +329,21 @@
       "localizedDescription": "Voetbal met alle 9 karakters van Shtax: 3 tegen 3 en een keeper, met eigen moves en ultimates. Bouw je droomteam in Dream Shtrix of speel tegen elkaar op dezelfde wifi.",
       "iconURL": "https://cihangir32.github.io/ck-app-production/icons/shtax-ball.png",
       "tintColor": "#0f8a4a",
-      "versions": []
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-12-26T19:41:40.944Z",
+          "localizedDescription": "De eerste versie van Shtax Ball: voetbal met alle 9 Shtax-karakters, 3 tegen 3 en een keeper.\r\n- AFTRAP: kies je eigen team en opstelling, iedereen is even sterk\r\n- DREAM SHTRIX: je eigen club met kaarten, packs, munten en een seizoen van 20 wedstrijden\r\n- SAMEN: tegen elkaar op dezelfde wifi, met gewone teams of ieder zijn droomteam\r\n- OEFENEN: probeer alle moves en ultimates, aanvallend en verdedigend\r\n- Elke ultimate heeft een eigen filmpje met de bal\r\n- Werkt ook met een Xbox- of PlayStation-controller",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.0/ShtaxBall-1.0.ipa",
+          "size": 42934184
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-26T19:41:40.944Z",
+      "versionDescription": "De eerste versie van Shtax Ball: voetbal met alle 9 Shtax-karakters, 3 tegen 3 en een keeper.\r\n- AFTRAP: kies je eigen team en opstelling, iedereen is even sterk\r\n- DREAM SHTRIX: je eigen club met kaarten, packs, munten en een seizoen van 20 wedstrijden\r\n- SAMEN: tegen elkaar op dezelfde wifi, met gewone teams of ieder zijn droomteam\r\n- OEFENEN: probeer alle moves en ultimates, aanvallend en verdedigend\r\n- Elke ultimate heeft een eigen filmpje met de bal\r\n- Werkt ook met een Xbox- of PlayStation-controller",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.0/ShtaxBall-1.0.ipa",
+      "size": 42934184
     }
   ],
   "news": []
