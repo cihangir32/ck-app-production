@@ -331,6 +331,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "1.1.1",
+          "date": "2026-12-26T22:06:17.758Z",
+          "localizedDescription": "Mooier en fijner:\r\n- Na een doelpunt wordt er eindelijk echt gejuicht: de maker vliegt als een vliegtuig weg en de hele ploeg viert het. De ander baalt\r\n- Een pass ziet er nu anders uit dan een schot, en je ziet spelers de bal aannemen\r\n- De keeper staat klaar met zijn handen, en iedereen kijkt naar de bal\r\n- De bal tikt mee met je voeten, deukt in bij een trap en rekt uit als hij hard gaat\r\n- Een kring laat zien waar een hoge bal neerkomt\r\n- Je telefoon trilt bij schoten, tackles en doelpunten (uit te zetten bij INSTELLINGEN)\r\n- Ga je even uit de app, dan staat het spel op pauze\r\n- Oefenen gaat verder met het onderdeel waar je was",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.1.1/ShtaxBall-1.1.1.ipa",
+          "size": 42969775
+        },
+        {
           "version": "1.1",
           "buildVersion": "1.1",
           "date": "2026-12-26T20:59:48.740Z",
@@ -347,11 +355,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.1",
-      "versionDate": "2026-12-26T20:59:48.740Z",
-      "versionDescription": "Het spel zelf is helemaal vernieuwd: jij kiest, en wie slimmer speelt wint.\r\n- Elke speler heeft zijn eigen aura, te zien boven zijn hoofd\r\n- DUELS: alles staat stil, je kiest BLAUW of ROOD en ziet alle punten. Verloren? COUNTER!\r\n- MOVES: kies je hoek. De verdediger kan blokken, en daarna kiest de keeper of hij zijn move gebruikt\r\n- Geen geluk meer: dichtbij is sterker, van ver wordt je schot zwakker\r\n- Getackeld? Dan lig je 2 tellen op de grond\r\n- Uitleg in het spel (het vraagteken) en vier oefeningen\r\n- Groter veld, keepers blijven op hun plek, en jouw schot is altijd jouw goal\r\n- Alles wordt vooraf geladen, dus geen haperingen\r\nSpeel je samen? Dan moeten jullie allebei 1.1 hebben.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.1/ShtaxBall-1.1.ipa",
-      "size": 42967714
+      "version": "1.1.1",
+      "versionDate": "2026-12-26T22:06:17.758Z",
+      "versionDescription": "Mooier en fijner:\r\n- Na een doelpunt wordt er eindelijk echt gejuicht: de maker vliegt als een vliegtuig weg en de hele ploeg viert het. De ander baalt\r\n- Een pass ziet er nu anders uit dan een schot, en je ziet spelers de bal aannemen\r\n- De keeper staat klaar met zijn handen, en iedereen kijkt naar de bal\r\n- De bal tikt mee met je voeten, deukt in bij een trap en rekt uit als hij hard gaat\r\n- Een kring laat zien waar een hoge bal neerkomt\r\n- Je telefoon trilt bij schoten, tackles en doelpunten (uit te zetten bij INSTELLINGEN)\r\n- Ga je even uit de app, dan staat het spel op pauze\r\n- Oefenen gaat verder met het onderdeel waar je was",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.1.1/ShtaxBall-1.1.1.ipa",
+      "size": 42969775
     }
   ],
   "news": []
