@@ -320,6 +320,16 @@
       "versionDescription": "• Instagram: geen onterecht \"bestaat niet\" meer\n   – Een geblokkeerd IP krijgt van Instagram soms \"niet gevonden\"; de app vraagt het dan aan de pc in plaats van dat te geloven\n• Instagram via de telefoon: als echte Safari\n   – De telefoon vraagt profielen nu op via een verborgen Instagram-pagina met je inlog-cookies, precies zoals Safari (gaf eerst \"bestaat niet\")\n   – Instellingen toont wat Instagram de telefoon het laatst antwoordde\n   – Log na deze update één keer opnieuw in bij Instagram",
       "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/Kartalmat-1.6/Kartalmat-1.6.ipa",
       "size": 962757
+    },
+    {
+      "name": "Shtax Ball",
+      "bundleIdentifier": "ck.production.shtaxball",
+      "developerName": "CK APP PRODUCTION",
+      "subtitle": "Anime-voetbal, 3 tegen 3",
+      "localizedDescription": "Voetbal met alle 9 karakters van Shtax: 3 tegen 3 en een keeper, met eigen moves en ultimates. Bouw je droomteam in Dream Shtrix of speel tegen elkaar op dezelfde wifi.",
+      "iconURL": "https://cihangir32.github.io/ck-app-production/icons/shtax-ball.png",
+      "tintColor": "#0f8a4a",
+      "versions": []
     }
   ],
   "news": []
