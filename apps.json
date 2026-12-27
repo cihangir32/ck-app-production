@@ -331,6 +331,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.3",
+          "buildVersion": "1.3",
+          "date": "2026-12-27T04:21:21.163Z",
+          "localizedDescription": "Bijna alles is verbeterd:\r\n- MAKKELIJK is nu echt makkelijk, en elk niveau is een duidelijke stap\r\n- Een ULTIMATE is veel sterker en bijna niet te houden\r\n- Keepermoves hebben een eigen filmpje\r\n- Stip GROEN in je mikpunt? Dan kan de keeper er niet bij. Ring WIT: PERFECT schot\r\n- Nieuw: schijnschot, kopbal, omhaal, effect, een-tweetje en combo's met passes\r\n- WISSEL vasthouden: een maat jaagt mee op de bal\r\n- Je ziet in een wolkje aan welke kleur de ander denkt\r\n- Gelijk? Dan volgt een GOUDEN GOAL\r\n- Herhaling na een goal, met afstand en snelheid, en een record voor je verste goal\r\n- Betere animaties: keepers, bochten, vallen, juichen en het slot\r\n- DREAM SHTRIX: 16 opdrachten, BESTE TEAM en dubbele kaarten verkopen\r\n- Eindscherm met beste speler en cijfers\r\n- Avond, avondzon en sneeuw\r\n- Zelf kiezen: grootte van de knoppen en hoe ver de camera staat\r\n- OEFENEN heeft 7 onderdelen, en onder ? staan de TRUCS\r\nSpeel je samen? Dan moeten jullie allebei 1.3 hebben.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.3/ShtaxBall-1.3.ipa",
+          "size": 42991064
+        },
+        {
           "version": "1.2",
           "buildVersion": "1.2",
           "date": "2026-12-26T22:22:28.086Z",
@@ -363,11 +371,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.2",
-      "versionDate": "2026-12-26T22:22:28.086Z",
-      "versionDescription": "Passen, de keeper en de knoppen zijn flink verbeterd:\r\n- Een PASS komt nu gewoon aan. De bal volgt je maat, en gaat er vanzelf overheen als er iemand tussen staat\r\n- Een stippellijn wijst aan wie de bal krijgt. Rood? Dan staat er iemand bij\r\n- Met de bal ben je even snel als wie je achterna zit, en na een pass heb je even rust\r\n- De bot tackelt minder snel en tikt niet meer onmenselijk snel door\r\n- Je aura loopt sneller vol, dus je haalt vaker je ULTIMATE. Na een tegendoelpunt raak je geen aura kwijt\r\n- De keeper blijft in zijn strafschopgebied en houdt de bal hoogstens 5 tellen vast\r\n- Bij je keeper en diep op je eigen helft is SCHIET nu VER WEG: een lange bal naar voren\r\n- DASH is de grote knop, met SCHIET en TACKLE erboven. Liever de oude knoppen? Kijk bij INSTELLINGEN\r\nSpeel je samen? Dan moeten jullie allebei 1.2 hebben.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.2/ShtaxBall-1.2.ipa",
-      "size": 42970180
+      "version": "1.3",
+      "versionDate": "2026-12-27T04:21:21.163Z",
+      "versionDescription": "Bijna alles is verbeterd:\r\n- MAKKELIJK is nu echt makkelijk, en elk niveau is een duidelijke stap\r\n- Een ULTIMATE is veel sterker en bijna niet te houden\r\n- Keepermoves hebben een eigen filmpje\r\n- Stip GROEN in je mikpunt? Dan kan de keeper er niet bij. Ring WIT: PERFECT schot\r\n- Nieuw: schijnschot, kopbal, omhaal, effect, een-tweetje en combo's met passes\r\n- WISSEL vasthouden: een maat jaagt mee op de bal\r\n- Je ziet in een wolkje aan welke kleur de ander denkt\r\n- Gelijk? Dan volgt een GOUDEN GOAL\r\n- Herhaling na een goal, met afstand en snelheid, en een record voor je verste goal\r\n- Betere animaties: keepers, bochten, vallen, juichen en het slot\r\n- DREAM SHTRIX: 16 opdrachten, BESTE TEAM en dubbele kaarten verkopen\r\n- Eindscherm met beste speler en cijfers\r\n- Avond, avondzon en sneeuw\r\n- Zelf kiezen: grootte van de knoppen en hoe ver de camera staat\r\n- OEFENEN heeft 7 onderdelen, en onder ? staan de TRUCS\r\nSpeel je samen? Dan moeten jullie allebei 1.3 hebben.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.3/ShtaxBall-1.3.ipa",
+      "size": 42991064
     }
   ],
   "news": []
