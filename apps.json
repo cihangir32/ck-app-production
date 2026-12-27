@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.6",
+          "buildVersion": "1.6",
+          "date": "2026-12-27T23:32:30.564Z",
+          "localizedDescription": "- SAMEN-ULT: twee spelers met een volle ULT dicht bij elkaar? Dan schieten ze samen. Elk duo heeft een eigen filmpje, 36 in totaal\r\n- 5 TEGEN 5 in De Neonkooi en 7 TEGEN 7 in De Donderkom (bij AFTRAP)\r\n- ONLINE: speel via internet tegen je vrienden, ook op 4G en 5G (als de server van een vriend aan staat)\r\n- Win je een duel als aanvaller? Ook dan een eigen kort filmpje\r\n- HOOGTEPUNTEN: kies zelf uit een lijst met goals, reddingen en net niet, met minuut en stand. En je kunt ze downloaden\r\n- DREAM SHTRIX: bekers, elke dag nieuwe uitdagingen, sterren die tonen hoe zwaar je tegenstander is, en je team gaat mee met je account\r\n- TUTORIAL: leer alles door het zelf te doen. Opnieuw doen kan bij INSTELLINGEN\r\nSpeel je samen? Dan moeten jullie allebei 1.6 hebben.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.6/ShtaxBall-1.6.ipa",
+          "size": 29798511
+        },
+        {
           "version": "1.5.1",
           "buildVersion": "1.5.1",
           "date": "2026-12-27T22:15:40.137Z",
@@ -411,11 +419,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.5.1",
-      "versionDate": "2026-12-27T22:15:40.137Z",
-      "versionDescription": "Ook de LICHTE move van elke keeper heeft nu zijn eigen filmpje, met de geluiden van zijn move uit Shtax:\r\n- MAAT: een frietje wordt een zwaard\r\n- PRODUCENT: plugt zijn lader in de bal en trekt hem leeg\r\n- ZÜBS: YUVARLAN, bal tegen bal\r\n- SOURCIE: PLOP, zijn dop en een straal sap\r\n- FAH-R: Ben! Ben! Ben!\r\n- CIOGPT: de walvis springt onder de bal omhoog\r\n- KTS: GİRİŞ erin, deur dicht. Komt hij er weer uit?\r\n- KAI-NIKO: de bal bevriest op het ijs\r\n- SHADOW MAAT: door de grond, recht voor de bal\r\nSpeel je samen? Dan moeten jullie allebei 1.5.1 hebben.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.5.1/ShtaxBall-1.5.1.ipa",
-      "size": 29739268
+      "version": "1.6",
+      "versionDate": "2026-12-27T23:32:30.564Z",
+      "versionDescription": "- SAMEN-ULT: twee spelers met een volle ULT dicht bij elkaar? Dan schieten ze samen. Elk duo heeft een eigen filmpje, 36 in totaal\r\n- 5 TEGEN 5 in De Neonkooi en 7 TEGEN 7 in De Donderkom (bij AFTRAP)\r\n- ONLINE: speel via internet tegen je vrienden, ook op 4G en 5G (als de server van een vriend aan staat)\r\n- Win je een duel als aanvaller? Ook dan een eigen kort filmpje\r\n- HOOGTEPUNTEN: kies zelf uit een lijst met goals, reddingen en net niet, met minuut en stand. En je kunt ze downloaden\r\n- DREAM SHTRIX: bekers, elke dag nieuwe uitdagingen, sterren die tonen hoe zwaar je tegenstander is, en je team gaat mee met je account\r\n- TUTORIAL: leer alles door het zelf te doen. Opnieuw doen kan bij INSTELLINGEN\r\nSpeel je samen? Dan moeten jullie allebei 1.6 hebben.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.6/ShtaxBall-1.6.ipa",
+      "size": 29798511
     }
   ],
   "news": []
