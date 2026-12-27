@@ -331,6 +331,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.4",
+          "buildVersion": "1.4",
+          "date": "2026-12-27T06:49:46.959Z",
+          "localizedDescription": "VEGEN! Druk een knop in en veeg naar een pijltje:\r\n- SCHIET omhoog: CHIP over je verdediger. Omlaag: SCHIJNSCHOT\r\n- PASS omhoog: HOGE BAL. Omlaag: STEEKPASS de ruimte in\r\n- DASH opzij: ZIDANE-draai. Omhoog: RAINBOW FLICK (kost 10 aura)\r\n- Na een RAINBOW kun je hem met SCHIET zo uit de lucht nemen\r\n- Verdedigers die erin trappen wankelen\r\n- OEFENEN: nieuw onderdeel SKILL MOVES, en de keeper gebruikt nu ook zijn move\r\n- Nieuwe uitleg over vegen onder het vraagteken\r\nSpeel je samen? Dan moeten jullie allebei 1.4 hebben.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.4/ShtaxBall-1.4.ipa",
+          "size": 42997677
+        },
+        {
           "version": "1.3.1",
           "buildVersion": "1.3.1",
           "date": "2026-12-27T06:15:07.659Z",
@@ -379,11 +387,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.3.1",
-      "versionDate": "2026-12-27T06:15:07.659Z",
-      "versionDescription": "Vaker een ULTIMATE:\r\n- Vanaf 50 loopt je aura 2 keer zo snel vol. Wachten met je MOVE loont dus\r\n- De bot krijgt dit ook, dus let op zijn gouden balkje\r\nSpeel je samen? Dan moeten jullie allebei 1.3.1 hebben.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.3.1/ShtaxBall-1.3.1.ipa",
-      "size": 42990281
+      "version": "1.4",
+      "versionDate": "2026-12-27T06:49:46.959Z",
+      "versionDescription": "VEGEN! Druk een knop in en veeg naar een pijltje:\r\n- SCHIET omhoog: CHIP over je verdediger. Omlaag: SCHIJNSCHOT\r\n- PASS omhoog: HOGE BAL. Omlaag: STEEKPASS de ruimte in\r\n- DASH opzij: ZIDANE-draai. Omhoog: RAINBOW FLICK (kost 10 aura)\r\n- Na een RAINBOW kun je hem met SCHIET zo uit de lucht nemen\r\n- Verdedigers die erin trappen wankelen\r\n- OEFENEN: nieuw onderdeel SKILL MOVES, en de keeper gebruikt nu ook zijn move\r\n- Nieuwe uitleg over vegen onder het vraagteken\r\nSpeel je samen? Dan moeten jullie allebei 1.4 hebben.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.4/ShtaxBall-1.4.ipa",
+      "size": 42997677
     }
   ],
   "news": []
