@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.5.1",
+          "buildVersion": "1.5.1",
+          "date": "2026-12-27T22:15:40.137Z",
+          "localizedDescription": "Ook de LICHTE move van elke keeper heeft nu zijn eigen filmpje, met de geluiden van zijn move uit Shtax:\r\n- MAAT: een frietje wordt een zwaard\r\n- PRODUCENT: plugt zijn lader in de bal en trekt hem leeg\r\n- ZÜBS: YUVARLAN, bal tegen bal\r\n- SOURCIE: PLOP, zijn dop en een straal sap\r\n- FAH-R: Ben! Ben! Ben!\r\n- CIOGPT: de walvis springt onder de bal omhoog\r\n- KTS: GİRİŞ erin, deur dicht. Komt hij er weer uit?\r\n- KAI-NIKO: de bal bevriest op het ijs\r\n- SHADOW MAAT: door de grond, recht voor de bal\r\nSpeel je samen? Dan moeten jullie allebei 1.5.1 hebben.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.5.1/ShtaxBall-1.5.1.ipa",
+          "size": 29739268
+        },
+        {
           "version": "1.5",
           "buildVersion": "1.5",
           "date": "2026-12-27T21:34:03.624Z",
@@ -403,11 +411,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.5",
-      "versionDate": "2026-12-27T21:34:03.624Z",
-      "versionDescription": "De GROTE update. En Shtax Ball is er nu ook voor ANDROID!\r\n- Samen spelen kan tussen iPhone en Android, op dezelfde wifi\r\n- Past op tablets en vouwtelefoons, open en dicht\r\n- Elke move heeft een eigen filmpje: schieten, verdedigen en keepen\r\n- Elke keeper heeft 2 moves: LICHT (20 aura) en STERK (50 aura)\r\n- Nieuwe topkeepers: ZÜBS, KTS en SHADOW MAAT met zijn VOID-net\r\n- Schoten maken de keeper moe: elke redding kost aura\r\n- Na de wedstrijd: je team in beeld en je beste speler roept zijn ultimate\r\n- HOOGTEPUNTEN: kijk goals en reddingen terug\r\n- STATISTIEKEN per potje en per speler\r\n- INLOGGEN met je Shtax-account, vrienden toevoegen en zien wie vaker wint\r\n- Pauze zet het spel nu bij jullie allebei stil\r\nSpeel je samen? Dan moeten jullie allebei 1.5 hebben.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.5/ShtaxBall-1.5.ipa",
-      "size": 29729406
+      "version": "1.5.1",
+      "versionDate": "2026-12-27T22:15:40.137Z",
+      "versionDescription": "Ook de LICHTE move van elke keeper heeft nu zijn eigen filmpje, met de geluiden van zijn move uit Shtax:\r\n- MAAT: een frietje wordt een zwaard\r\n- PRODUCENT: plugt zijn lader in de bal en trekt hem leeg\r\n- ZÜBS: YUVARLAN, bal tegen bal\r\n- SOURCIE: PLOP, zijn dop en een straal sap\r\n- FAH-R: Ben! Ben! Ben!\r\n- CIOGPT: de walvis springt onder de bal omhoog\r\n- KTS: GİRİŞ erin, deur dicht. Komt hij er weer uit?\r\n- KAI-NIKO: de bal bevriest op het ijs\r\n- SHADOW MAAT: door de grond, recht voor de bal\r\nSpeel je samen? Dan moeten jullie allebei 1.5.1 hebben.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.5.1/ShtaxBall-1.5.1.ipa",
+      "size": 29739268
     }
   ],
   "news": []
