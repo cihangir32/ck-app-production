@@ -14,6 +14,14 @@
       "tintColor": "#1D2D35",
       "versions": [
         {
+          "version": "1.19",
+          "buildVersion": "1.19",
+          "date": "2026-12-27T10:05:45.741Z",
+          "localizedDescription": "- Yoklama-instellingen: Özel program, gekozen yoklama's (zoals İkindi) een periode lang elke dag, web en iOS\n- iOS-bouwscript werkt nu op elke pc: gebruikt de eigen Downloads-map\n- Görev: volgorde yemekçiler klopt nu ook bij 2 per dag en een oneven aantal leerlingen, web en iOS\n- Giriş Çıkış: çarpı-vakje op de kaart weer weg, web en iOS",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.19/KTS-1.19.ipa",
+          "size": 15526188
+        },
+        {
           "version": "1.18",
           "buildVersion": "1.18",
           "date": "2026-12-24T18:35:30.684Z",
@@ -134,11 +142,11 @@
           "size": 15179464
         }
       ],
-      "version": "1.18",
-      "versionDate": "2026-12-24T18:35:30.684Z",
-      "versionDescription": "- Absenties: Zonder vak zet het uur standaard op Hele dag; kopbalk schuift niet meer opzij (overflow clip), web en iOS\n- Absenties: vinkje Zonder vak (vak optioneel) en bij Voorkeuren standaard aan, web en iOS",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.18/KTS-1.18.ipa",
-      "size": 15526478
+      "version": "1.19",
+      "versionDate": "2026-12-27T10:05:45.741Z",
+      "versionDescription": "- Yoklama-instellingen: Özel program, gekozen yoklama's (zoals İkindi) een periode lang elke dag, web en iOS\n- iOS-bouwscript werkt nu op elke pc: gebruikt de eigen Downloads-map\n- Görev: volgorde yemekçiler klopt nu ook bij 2 per dag en een oneven aantal leerlingen, web en iOS\n- Giriş Çıkış: çarpı-vakje op de kaart weer weg, web en iOS",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/KTS-1.19/KTS-1.19.ipa",
+      "size": 15526188
     },
     {
       "name": "Aramat",
