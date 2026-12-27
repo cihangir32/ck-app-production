@@ -331,6 +331,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.3.1",
+          "buildVersion": "1.3.1",
+          "date": "2026-12-27T06:15:07.659Z",
+          "localizedDescription": "Vaker een ULTIMATE:\r\n- Vanaf 50 loopt je aura 2 keer zo snel vol. Wachten met je MOVE loont dus\r\n- De bot krijgt dit ook, dus let op zijn gouden balkje\r\nSpeel je samen? Dan moeten jullie allebei 1.3.1 hebben.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.3.1/ShtaxBall-1.3.1.ipa",
+          "size": 42990281
+        },
+        {
           "version": "1.3",
           "buildVersion": "1.3",
           "date": "2026-12-27T04:21:21.163Z",
@@ -371,11 +379,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.3",
-      "versionDate": "2026-12-27T04:21:21.163Z",
-      "versionDescription": "Bijna alles is verbeterd:\r\n- MAKKELIJK is nu echt makkelijk, en elk niveau is een duidelijke stap\r\n- Een ULTIMATE is veel sterker en bijna niet te houden\r\n- Keepermoves hebben een eigen filmpje\r\n- Stip GROEN in je mikpunt? Dan kan de keeper er niet bij. Ring WIT: PERFECT schot\r\n- Nieuw: schijnschot, kopbal, omhaal, effect, een-tweetje en combo's met passes\r\n- WISSEL vasthouden: een maat jaagt mee op de bal\r\n- Je ziet in een wolkje aan welke kleur de ander denkt\r\n- Gelijk? Dan volgt een GOUDEN GOAL\r\n- Herhaling na een goal, met afstand en snelheid, en een record voor je verste goal\r\n- Betere animaties: keepers, bochten, vallen, juichen en het slot\r\n- DREAM SHTRIX: 16 opdrachten, BESTE TEAM en dubbele kaarten verkopen\r\n- Eindscherm met beste speler en cijfers\r\n- Avond, avondzon en sneeuw\r\n- Zelf kiezen: grootte van de knoppen en hoe ver de camera staat\r\n- OEFENEN heeft 7 onderdelen, en onder ? staan de TRUCS\r\nSpeel je samen? Dan moeten jullie allebei 1.3 hebben.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.3/ShtaxBall-1.3.ipa",
-      "size": 42991064
+      "version": "1.3.1",
+      "versionDate": "2026-12-27T06:15:07.659Z",
+      "versionDescription": "Vaker een ULTIMATE:\r\n- Vanaf 50 loopt je aura 2 keer zo snel vol. Wachten met je MOVE loont dus\r\n- De bot krijgt dit ook, dus let op zijn gouden balkje\r\nSpeel je samen? Dan moeten jullie allebei 1.3.1 hebben.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.3.1/ShtaxBall-1.3.1.ipa",
+      "size": 42990281
     }
   ],
   "news": []
