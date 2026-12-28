@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.6.1",
+          "buildVersion": "1.6.1",
+          "date": "2026-12-28T00:14:40.023Z",
+          "localizedDescription": "- TUTORIAL: bij elke keuze (duel, schot, keepen) wacht de klok op jou, met uitleg erbij\r\n- TUTORIAL: korte uitleg over aura, duels, de punten en wanneer het wel of geen goal is\r\n- TUTORIAL: na je keuze zie je jouw punten naast die van de ander, en waarom je won of verloor\r\n- GOED! is kleiner en rustiger\r\n- Veel minder tekst in de filmpjes: alleen de naam en de grote klap\r\n- Woorden en getallen vallen in het spel niet meer over elkaar\r\n- Bij elke SAMEN-ULT hoor je nu allebei de spelers (alleen FAH-R heeft nog geen opnames)\r\nSpeel je samen? 1.6 en 1.6.1 kunnen gewoon tegen elkaar.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.6.1/ShtaxBall-1.6.1.ipa",
+          "size": 29804202
+        },
+        {
           "version": "1.6",
           "buildVersion": "1.6",
           "date": "2026-12-27T23:32:30.564Z",
@@ -419,11 +427,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.6",
-      "versionDate": "2026-12-27T23:32:30.564Z",
-      "versionDescription": "- SAMEN-ULT: twee spelers met een volle ULT dicht bij elkaar? Dan schieten ze samen. Elk duo heeft een eigen filmpje, 36 in totaal\r\n- 5 TEGEN 5 in De Neonkooi en 7 TEGEN 7 in De Donderkom (bij AFTRAP)\r\n- ONLINE: speel via internet tegen je vrienden, ook op 4G en 5G (als de server van een vriend aan staat)\r\n- Win je een duel als aanvaller? Ook dan een eigen kort filmpje\r\n- HOOGTEPUNTEN: kies zelf uit een lijst met goals, reddingen en net niet, met minuut en stand. En je kunt ze downloaden\r\n- DREAM SHTRIX: bekers, elke dag nieuwe uitdagingen, sterren die tonen hoe zwaar je tegenstander is, en je team gaat mee met je account\r\n- TUTORIAL: leer alles door het zelf te doen. Opnieuw doen kan bij INSTELLINGEN\r\nSpeel je samen? Dan moeten jullie allebei 1.6 hebben.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.6/ShtaxBall-1.6.ipa",
-      "size": 29798511
+      "version": "1.6.1",
+      "versionDate": "2026-12-28T00:14:40.023Z",
+      "versionDescription": "- TUTORIAL: bij elke keuze (duel, schot, keepen) wacht de klok op jou, met uitleg erbij\r\n- TUTORIAL: korte uitleg over aura, duels, de punten en wanneer het wel of geen goal is\r\n- TUTORIAL: na je keuze zie je jouw punten naast die van de ander, en waarom je won of verloor\r\n- GOED! is kleiner en rustiger\r\n- Veel minder tekst in de filmpjes: alleen de naam en de grote klap\r\n- Woorden en getallen vallen in het spel niet meer over elkaar\r\n- Bij elke SAMEN-ULT hoor je nu allebei de spelers (alleen FAH-R heeft nog geen opnames)\r\nSpeel je samen? 1.6 en 1.6.1 kunnen gewoon tegen elkaar.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.6.1/ShtaxBall-1.6.1.ipa",
+      "size": 29804202
     }
   ],
   "news": []
