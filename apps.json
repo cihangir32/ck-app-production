@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.7.1",
+          "buildVersion": "1.7.1",
+          "date": "2026-12-28T23:58:39.577Z",
+          "localizedDescription": "- ONLINE: ping in milliseconden (ms) staat nu linksboven in beeld tijdens een potje (groen/geel/rood)\r\n- INSTELLINGEN: nieuwe knop PING (MS) om de teller uit of aan te zetten (staat standaard aan)\r\n- SERVER: veel soepeler en sneller doorgeefpad, en toont nu ook de ping in ms bij online spelers\r\nSpeel je samen? 1.7 en 1.7.1 kunnen gewoon tegen elkaar.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.7.1/ShtaxBall-1.7.1.ipa",
+          "size": 29811271
+        },
+        {
           "version": "1.7",
           "buildVersion": "1.7",
           "date": "2026-12-28T21:31:15.812Z",
@@ -435,11 +443,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.7",
-      "versionDate": "2026-12-28T21:31:15.812Z",
-      "versionDescription": "- ONLINE & SAMEN: nu ook 5 tegen 5 en 7 tegen 7 spelen (bij gewone teams in de lobby)\r\n- CO-OP: met z'n 3 of 4 samen spelen! Kies FIFA-stijl je kant in de lobby: 2v1, 1v2 of 2v2 (max 2 per team)\r\n- VRIENDEN: nieuw verzoeksysteem. Stuur een vriendschapsverzoek; de ander drukt op JA en jullie zijn allebei meteen vriend\r\n- INVITES: nodig een vriend direct uit vanuit de lobby of VRIENDEN. Met 1 tik op SPEEL zit je samen in de lobby\r\n- SERVER: nieuwe vrienden vinden de draaiende server nu meteen (geen minuten wachten meer)\r\nSpeel je samen? Iedereen heeft 1.7 nodig (en een nieuwe Shtax Ball Server voor 2v1/2v2 en 5v5/7v7).",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.7/ShtaxBall-1.7.ipa",
-      "size": 29811146
+      "version": "1.7.1",
+      "versionDate": "2026-12-28T23:58:39.577Z",
+      "versionDescription": "- ONLINE: ping in milliseconden (ms) staat nu linksboven in beeld tijdens een potje (groen/geel/rood)\r\n- INSTELLINGEN: nieuwe knop PING (MS) om de teller uit of aan te zetten (staat standaard aan)\r\n- SERVER: veel soepeler en sneller doorgeefpad, en toont nu ook de ping in ms bij online spelers\r\nSpeel je samen? 1.7 en 1.7.1 kunnen gewoon tegen elkaar.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.7.1/ShtaxBall-1.7.1.ipa",
+      "size": 29811271
     }
   ],
   "news": []
