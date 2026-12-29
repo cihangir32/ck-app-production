@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.9",
+          "buildVersion": "1.9",
+          "date": "2026-12-29T00:37:14.936Z",
+          "localizedDescription": "- ANDROID 120 FPS: geen 60 Hz VSync-limiet of 48 fps-dips meer! Physics naar 60 ticks/sec en slimmere 3D-schaal op Android (ook Z Fold 8)\r\n- CUSTOM OPSTELLING GEFIXT: sleep een speler -> schakelt automatisch naar CUSTOM, wordt bij KLAAR echt opgeslagen en direct in het potje gebruikt (AFTRAP & DREAM SHTRIX)\r\n- CO-OP DUIDELIJKER: FIFA-stijl gekleurde pijltjes boven elke speler (geel, groen, paars, oranje — geen teamblauw/rood)\r\n- CO-OP PASSEN: past automatisch bij voorkeur naar je vriend (nooit naar jezelf)\r\n- CO-OP MOEILIJKHEID: kies MAKKELIJK t/m EXTREEM als je samen tegen bots speelt\r\n- KNOPPEN VERPLAATSEN: sleep DASH, PAS, MOVE en SCHIET zelf waar je wilt (Instellingen -> KNOPPEN VERPLAATSEN)\r\nSpeel je samen? Iedereen kan het beste updaten naar 1.9.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9/ShtaxBall-1.9.ipa",
+          "size": 29817907
+        },
+        {
           "version": "1.8",
           "buildVersion": "1.8",
           "date": "2026-12-29T00:24:58.680Z",
@@ -451,11 +459,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.8",
-      "versionDate": "2026-12-29T00:24:58.680Z",
-      "versionDescription": "- 120 HZ & FPS: soepeler op Android en iOS (ook Z Fold 8). Live FPS-teller linksboven + aan/uit knop in Instellingen\r\n- PUUR MODUS: spelen zonder moves, ults of duels — wel Zidane, Rainbow en normale schoten (ook online!)\r\n- ONLINE: SAMEN heet nu ONLINE en zit ook direct in AFTRAP en DREAM SHTRIX\r\n- VRIJE OPSTELLING: sleep spelers vrij over het veld; hun rol (VER/MID/AAN) verandert automatisch mee\r\n- KEEPER: de bal is niet meer af te pakken van de keeper\r\n- MOEILIJKHEID: alle niveaus iets pittiger gemaakt (makkelijk geen 20-0 meer, extreem net-net)\r\n- GELUIDEN: afwisselende originele stemopnames bij verdedigings- en dribbelmoves\r\n- DREAM SHTRIX: 5 tegen 5 optie, bekerkast, Club Legends (meeste goals per kaart) en vriendenoverzicht\r\nSpeel je samen? 1.7, 1.7.1 en 1.8 gebruiken dezelfde netwerkversie.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.8/ShtaxBall-1.8.ipa",
-      "size": 29815785
+      "version": "1.9",
+      "versionDate": "2026-12-29T00:37:14.936Z",
+      "versionDescription": "- ANDROID 120 FPS: geen 60 Hz VSync-limiet of 48 fps-dips meer! Physics naar 60 ticks/sec en slimmere 3D-schaal op Android (ook Z Fold 8)\r\n- CUSTOM OPSTELLING GEFIXT: sleep een speler -> schakelt automatisch naar CUSTOM, wordt bij KLAAR echt opgeslagen en direct in het potje gebruikt (AFTRAP & DREAM SHTRIX)\r\n- CO-OP DUIDELIJKER: FIFA-stijl gekleurde pijltjes boven elke speler (geel, groen, paars, oranje — geen teamblauw/rood)\r\n- CO-OP PASSEN: past automatisch bij voorkeur naar je vriend (nooit naar jezelf)\r\n- CO-OP MOEILIJKHEID: kies MAKKELIJK t/m EXTREEM als je samen tegen bots speelt\r\n- KNOPPEN VERPLAATSEN: sleep DASH, PAS, MOVE en SCHIET zelf waar je wilt (Instellingen -> KNOPPEN VERPLAATSEN)\r\nSpeel je samen? Iedereen kan het beste updaten naar 1.9.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9/ShtaxBall-1.9.ipa",
+      "size": 29817907
     }
   ],
   "news": []
