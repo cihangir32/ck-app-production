@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.9.3",
+          "buildVersion": "1.9.3",
+          "date": "2026-12-29T08:19:57.204Z",
+          "localizedDescription": "- ANDROID OPENGL ES 3.0 (gl_compatibility): stapt op Android af van Godot's Vulkan Mobile renderer (die op Samsung naar 48 Hz kon terugvallen) naar lichtere, koelere OpenGL ES 3.0; iOS blijft op Metal\r\n- ECHTE CPU-TIJD (MS): linksboven staat nu de echte game-CPU-tijd in tienden van ms (bijv. \"120 FPS · 2.1ms\") zonder VSync-wachttijd\r\nSpeel je samen? 1.9, 1.9.1, 1.9.2 en 1.9.3 kunnen gewoon tegen elkaar.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.3/ShtaxBall-1.9.3.ipa",
+          "size": 29821080
+        },
+        {
           "version": "1.9.2",
           "buildVersion": "1.9.2",
           "date": "2026-12-29T01:42:47.928Z",
@@ -475,11 +483,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.9.2",
-      "versionDate": "2026-12-29T01:42:47.928Z",
-      "versionDescription": "- FPS + FRAMETIJD (MS): linksboven zie je nu bijv. \"120 FPS · 5ms\" zodat je meteen ziet of het toestel of het spel de rem is\r\n- MAX FPS KEUZE: kies 60, 90 of 120 FPS in Instellingen (90 of 60 blijft koeler tegen Samsung 48 FPS-hittedips)\r\n- GEEN 120x/SEC SHADER-VERSPILLING MEER: bal, gras, kringen en stadion sturen alleen nog updates als er echt iets verandert\r\n- HALVE 2D-HUD BELASTING: aanraakknoppen en overlay hertekenen op mobiel op 60 Hz terwijl 3D gewoon op 120 FPS blijft lopen\r\n- KOELERE MOBIELE GPU: publiek zonder discard (Early-Z blijft aan), lichtere kringen, slimmere 3D-schaal (0.62 / 0.78 / 0.90) en triple buffering (swapchain=3)\r\n- IPHONE PROMOTION 120 HZ: CADisableMinimumFrameDurationOnPhone aangezet voor 120 Hz op iPhone Pro-modellen (zoals 14 Pro Max)\r\nSpeel je samen? 1.9, 1.9.1 en 1.9.2 kunnen gewoon tegen elkaar.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.2/ShtaxBall-1.9.2.ipa",
-      "size": 29821086
+      "version": "1.9.3",
+      "versionDate": "2026-12-29T08:19:57.204Z",
+      "versionDescription": "- ANDROID OPENGL ES 3.0 (gl_compatibility): stapt op Android af van Godot's Vulkan Mobile renderer (die op Samsung naar 48 Hz kon terugvallen) naar lichtere, koelere OpenGL ES 3.0; iOS blijft op Metal\r\n- ECHTE CPU-TIJD (MS): linksboven staat nu de echte game-CPU-tijd in tienden van ms (bijv. \"120 FPS · 2.1ms\") zonder VSync-wachttijd\r\nSpeel je samen? 1.9, 1.9.1, 1.9.2 en 1.9.3 kunnen gewoon tegen elkaar.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.3/ShtaxBall-1.9.3.ipa",
+      "size": 29821080
     }
   ],
   "news": []
