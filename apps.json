@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.9.5",
+          "buildVersion": "1.9.5",
+          "date": "2026-12-29T08:39:10.609Z",
+          "localizedDescription": "- ZELFDE KLEUREN OP ANDROID: OpenGL ES 3.0 toont gras, lijnen, gloed en spelers nu weer met dezelfde frisse kleuren als op Vulkan/Metal\r\n- PUUR MODUS OPGESCHOOND: geen MOVE/ULT/DRIBBEL/PAK AF-knoppen meer en geen ULT-melding, gouden vlammen of SAMEN-ULT lijn meer bij de aurameter\r\n- STABIELERE 120 FPS: duizenden per-frame allocaties uit wedstrijd/HUD gehaald, geen +100 draw-call ghost-pieken bij trucs en nog lichter publiek op ZUINIG\r\nSpeel je samen? 1.9 t/m 1.9.5 kunnen gewoon tegen elkaar.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.5/ShtaxBall-1.9.5.ipa",
+          "size": 29821376
+        },
+        {
           "version": "1.9.3",
           "buildVersion": "1.9.3",
           "date": "2026-12-29T08:19:57.204Z",
@@ -483,11 +491,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.9.3",
-      "versionDate": "2026-12-29T08:19:57.204Z",
-      "versionDescription": "- ANDROID OPENGL ES 3.0 (gl_compatibility): stapt op Android af van Godot's Vulkan Mobile renderer (die op Samsung naar 48 Hz kon terugvallen) naar lichtere, koelere OpenGL ES 3.0; iOS blijft op Metal\r\n- ECHTE CPU-TIJD (MS): linksboven staat nu de echte game-CPU-tijd in tienden van ms (bijv. \"120 FPS · 2.1ms\") zonder VSync-wachttijd\r\nSpeel je samen? 1.9, 1.9.1, 1.9.2 en 1.9.3 kunnen gewoon tegen elkaar.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.3/ShtaxBall-1.9.3.ipa",
-      "size": 29821080
+      "version": "1.9.5",
+      "versionDate": "2026-12-29T08:39:10.609Z",
+      "versionDescription": "- ZELFDE KLEUREN OP ANDROID: OpenGL ES 3.0 toont gras, lijnen, gloed en spelers nu weer met dezelfde frisse kleuren als op Vulkan/Metal\r\n- PUUR MODUS OPGESCHOOND: geen MOVE/ULT/DRIBBEL/PAK AF-knoppen meer en geen ULT-melding, gouden vlammen of SAMEN-ULT lijn meer bij de aurameter\r\n- STABIELERE 120 FPS: duizenden per-frame allocaties uit wedstrijd/HUD gehaald, geen +100 draw-call ghost-pieken bij trucs en nog lichter publiek op ZUINIG\r\nSpeel je samen? 1.9 t/m 1.9.5 kunnen gewoon tegen elkaar.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.5/ShtaxBall-1.9.5.ipa",
+      "size": 29821376
     }
   ],
   "news": []
