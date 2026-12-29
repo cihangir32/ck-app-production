@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "2.0",
+          "buildVersion": "2.0",
+          "date": "2026-12-29T09:37:21.688Z",
+          "localizedDescription": "- STRAAK MINIMALISTISCH UI-REDESIGN: Dream Shtrix, Online (Server/WiFi tabs), Aftrap, Hoofdmenu en Instellingen helemaal opgeschoond, subteksten weg en nul overlappende knoppen\r\n- DREAM SHTRIX VRIENDEN PROFIEL: klik op een vriend om al zijn stats, bekers, Club Legends én zijn laatst opgeslagen team met echte kaarten te zien\r\n- STATISTIEKEN PER GAMEMODE: filter op ALLE MODI, AFTRAP, ONLINE, DREAM SHTRIX of PUUR met duidelijk modus-label\r\n- KEUZEKNOPPEN ZONDER OVERLAP: ook met verplaatste knoppen overlappen BLAUW/ROOD, LICHT/STERK, BLOK en COUNTER nooit meer\r\n- ZIJNET-BUG GEFIXT: schoten tegen de buitenkant van het zijnet of achter de doellijn tellen niet meer als goal\r\n- MOEILIJKHEIDSGRADEN OPGEKRIKT: Makkelijk zit nu tussen oud Gewoon en Moeilijk, en Gewoon/Moeilijk/Extreem zijn allemaal een tikje pittiger\r\nSpeel je samen? 1.9 t/m 2.0 kunnen gewoon tegen elkaar.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.0/ShtaxBall-2.0.ipa",
+          "size": 29822885
+        },
+        {
           "version": "1.9.5",
           "buildVersion": "1.9.5",
           "date": "2026-12-29T08:39:10.609Z",
@@ -491,11 +499,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.9.5",
-      "versionDate": "2026-12-29T08:39:10.609Z",
-      "versionDescription": "- ZELFDE KLEUREN OP ANDROID: OpenGL ES 3.0 toont gras, lijnen, gloed en spelers nu weer met dezelfde frisse kleuren als op Vulkan/Metal\r\n- PUUR MODUS OPGESCHOOND: geen MOVE/ULT/DRIBBEL/PAK AF-knoppen meer en geen ULT-melding, gouden vlammen of SAMEN-ULT lijn meer bij de aurameter\r\n- STABIELERE 120 FPS: duizenden per-frame allocaties uit wedstrijd/HUD gehaald, geen +100 draw-call ghost-pieken bij trucs en nog lichter publiek op ZUINIG\r\nSpeel je samen? 1.9 t/m 1.9.5 kunnen gewoon tegen elkaar.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.5/ShtaxBall-1.9.5.ipa",
-      "size": 29821376
+      "version": "2.0",
+      "versionDate": "2026-12-29T09:37:21.688Z",
+      "versionDescription": "- STRAAK MINIMALISTISCH UI-REDESIGN: Dream Shtrix, Online (Server/WiFi tabs), Aftrap, Hoofdmenu en Instellingen helemaal opgeschoond, subteksten weg en nul overlappende knoppen\r\n- DREAM SHTRIX VRIENDEN PROFIEL: klik op een vriend om al zijn stats, bekers, Club Legends én zijn laatst opgeslagen team met echte kaarten te zien\r\n- STATISTIEKEN PER GAMEMODE: filter op ALLE MODI, AFTRAP, ONLINE, DREAM SHTRIX of PUUR met duidelijk modus-label\r\n- KEUZEKNOPPEN ZONDER OVERLAP: ook met verplaatste knoppen overlappen BLAUW/ROOD, LICHT/STERK, BLOK en COUNTER nooit meer\r\n- ZIJNET-BUG GEFIXT: schoten tegen de buitenkant van het zijnet of achter de doellijn tellen niet meer als goal\r\n- MOEILIJKHEIDSGRADEN OPGEKRIKT: Makkelijk zit nu tussen oud Gewoon en Moeilijk, en Gewoon/Moeilijk/Extreem zijn allemaal een tikje pittiger\r\nSpeel je samen? 1.9 t/m 2.0 kunnen gewoon tegen elkaar.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.0/ShtaxBall-2.0.ipa",
+      "size": 29822885
     }
   ],
   "news": []
