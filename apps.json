@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "2.0.3",
+          "buildVersion": "2.0.3",
+          "date": "2026-12-29T18:56:37.110Z",
+          "localizedDescription": "- ORIGINEEL 2.0 GAME-DESIGN VERFIJND: terug naar de vertrouwde Shtax Ball 2.0 uitstraling (echt grasveld, schuine knoppen, volle 3D-held en origineel logo), maar veel rustiger, cleaner en minder druk\r\n- STRAKKE KLEURHIERARCHIE: alleen de hoofdknop (AFTRAP / SPELEN / POTJE MAKEN) knalt in geel; de rest staat rustig en overzichtelijk in diep-inkt, paars en creme zonder overlap\r\n- ONLINE WIFI / SERVER TOGGLE: standaard op WIFI (met 4-letter code zoeken) en met 1 tik naar SERVER\r\n- INCLUSIEF ALLE 2.0 UPDATES: 120 FPS, Dream Shtrix vriendenprofielen met teamkaarten, statistieken per gamemode, zijnet-fix, scherpere AI en verplaatsbare knoppen zonder overlap\r\nSpeel je samen? 1.9 t/m 2.0.3 kunnen gewoon tegen elkaar.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.0.3/ShtaxBall-2.0.3.ipa",
+          "size": 29822828
+        },
+        {
           "version": "2.0.2",
           "buildVersion": "2.0.2",
           "date": "2026-12-29T18:46:51.697Z",
@@ -515,11 +523,11 @@
           "size": 42934184
         }
       ],
-      "version": "2.0.2",
-      "versionDate": "2026-12-29T18:46:51.697Z",
-      "versionDescription": "- ECHT MOBIEL GAME-UI DESIGN (BRAWL PITCH ARCADE): terug naar het echte voetbalspel-gevoel met groen grasveld, stadion-achtergronden, dikke comic-outlines, 3D-knoppen met glans en volle 3D-held op het hoofdmenu — nul admin-panel look en nul overlappende knoppen\r\n- ONLINE WIFI / SERVER TOGGLE: standaard op Wi-Fi (met 4-letter code zoeken) en met 1 tik naar Server\r\n- DREAM SHTRIX GAME-DASHBOARD: strak creme wedstrijd-placard, grote gele SPELEN knop, kleur-gecodeerde onderste balk en bugfix bij gratis packs\r\n- INSTELLINGEN IN 3 TABS: Beeld & FPS (120 Hz, Ping, FPS-teller), Geluid (alle 4 schuiven) en Besturing & Camera\r\n- STATISTIEKEN PER GAMEMODE & KLIKBARE VRIENDEN MET TEAMKAARTEN: strak op iPhone, Tablet en Z Fold 8\r\nSpeel je samen? 1.9 t/m 2.0.2 kunnen gewoon tegen elkaar.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.0.2/ShtaxBall-2.0.2.ipa",
-      "size": 29826782
+      "version": "2.0.3",
+      "versionDate": "2026-12-29T18:56:37.110Z",
+      "versionDescription": "- ORIGINEEL 2.0 GAME-DESIGN VERFIJND: terug naar de vertrouwde Shtax Ball 2.0 uitstraling (echt grasveld, schuine knoppen, volle 3D-held en origineel logo), maar veel rustiger, cleaner en minder druk\r\n- STRAKKE KLEURHIERARCHIE: alleen de hoofdknop (AFTRAP / SPELEN / POTJE MAKEN) knalt in geel; de rest staat rustig en overzichtelijk in diep-inkt, paars en creme zonder overlap\r\n- ONLINE WIFI / SERVER TOGGLE: standaard op WIFI (met 4-letter code zoeken) en met 1 tik naar SERVER\r\n- INCLUSIEF ALLE 2.0 UPDATES: 120 FPS, Dream Shtrix vriendenprofielen met teamkaarten, statistieken per gamemode, zijnet-fix, scherpere AI en verplaatsbare knoppen zonder overlap\r\nSpeel je samen? 1.9 t/m 2.0.3 kunnen gewoon tegen elkaar.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.0.3/ShtaxBall-2.0.3.ipa",
+      "size": 29822828
     }
   ],
   "news": []
