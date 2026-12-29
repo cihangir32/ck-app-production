@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "2.0.4",
+          "buildVersion": "2.0.4",
+          "date": "2026-12-29T21:52:44.191Z",
+          "localizedDescription": "- PRODUCENT VOS-DRIBBEL MOVE: Producent heeft nu zijn echte 3D-vos (met muts!) als alternatieve dribbel-move! Om de beurt wisselt hij tussen ŞARJ BİTTİ en VOS! — hij poeft met oranje rook in de vos, sprint en springt langs de verdediger met de originele vos voice cue, en poeft weer terug\r\n- INCLUSIEF ALLE 2.0.3 UPDATES: rustiger verfijnd 2.0 game-design zonder overlap, Online standaard op WIFI + 1-tik SERVER toggle, 120 FPS, Dream Shtrix vriendenprofielen met teamkaarten en statistieken per gamemode\r\nSpeel je samen? 1.9 t/m 2.0.4 kunnen gewoon tegen elkaar.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.0.4/ShtaxBall-2.0.4.ipa",
+          "size": 29823628
+        },
+        {
           "version": "2.0.3",
           "buildVersion": "2.0.3",
           "date": "2026-12-29T18:56:37.110Z",
@@ -523,11 +531,11 @@
           "size": 42934184
         }
       ],
-      "version": "2.0.3",
-      "versionDate": "2026-12-29T18:56:37.110Z",
-      "versionDescription": "- ORIGINEEL 2.0 GAME-DESIGN VERFIJND: terug naar de vertrouwde Shtax Ball 2.0 uitstraling (echt grasveld, schuine knoppen, volle 3D-held en origineel logo), maar veel rustiger, cleaner en minder druk\r\n- STRAKKE KLEURHIERARCHIE: alleen de hoofdknop (AFTRAP / SPELEN / POTJE MAKEN) knalt in geel; de rest staat rustig en overzichtelijk in diep-inkt, paars en creme zonder overlap\r\n- ONLINE WIFI / SERVER TOGGLE: standaard op WIFI (met 4-letter code zoeken) en met 1 tik naar SERVER\r\n- INCLUSIEF ALLE 2.0 UPDATES: 120 FPS, Dream Shtrix vriendenprofielen met teamkaarten, statistieken per gamemode, zijnet-fix, scherpere AI en verplaatsbare knoppen zonder overlap\r\nSpeel je samen? 1.9 t/m 2.0.3 kunnen gewoon tegen elkaar.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.0.3/ShtaxBall-2.0.3.ipa",
-      "size": 29822828
+      "version": "2.0.4",
+      "versionDate": "2026-12-29T21:52:44.191Z",
+      "versionDescription": "- PRODUCENT VOS-DRIBBEL MOVE: Producent heeft nu zijn echte 3D-vos (met muts!) als alternatieve dribbel-move! Om de beurt wisselt hij tussen ŞARJ BİTTİ en VOS! — hij poeft met oranje rook in de vos, sprint en springt langs de verdediger met de originele vos voice cue, en poeft weer terug\r\n- INCLUSIEF ALLE 2.0.3 UPDATES: rustiger verfijnd 2.0 game-design zonder overlap, Online standaard op WIFI + 1-tik SERVER toggle, 120 FPS, Dream Shtrix vriendenprofielen met teamkaarten en statistieken per gamemode\r\nSpeel je samen? 1.9 t/m 2.0.4 kunnen gewoon tegen elkaar.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.0.4/ShtaxBall-2.0.4.ipa",
+      "size": 29823628
     }
   ],
   "news": []
