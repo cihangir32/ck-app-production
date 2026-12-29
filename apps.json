@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.9.1",
+          "buildVersion": "1.9.1",
+          "date": "2026-12-29T00:51:15.985Z",
+          "localizedDescription": "- 120 FPS ECHT ONTGRENDELD: VSync stond in het Android/iOS-pakket zelf nog op 1; nu echt uit (vsync_mode=0) en max_physics_steps_per_frame echt op 4\r\n- 42% MINDER DRAW CALLS: zwarte outlines staan op mobiel uit tijdens het open spel (4v4: 410 -> 237, 7v7: 717 -> 414) en gaan tijdens filmpjes weer aan\r\n- HALVE ANIMATIE-CPU: anime-animatie \"op tweeën\" (60 Hz / 40 Hz voor achtergrondspelers; jij en de baldrager blijven altijd op volle snelheid)\r\n- LICHTER GRAS & SCHADUWEN: lichte grasshader zonder zware lus, vervangen door ovale schaduwschijfjes + geen losse allocaties per frame\r\n- ~65% MINDER PUBLIEK-OVERDRAW: veel minder discard-quads op mobiel (ook op Z Fold 8 & iPhone 14 Pro Max)\r\n- LICHTERE SNEEUW, HUD & BALSPOREN: minder sneeuwvlokken zonder dither-discard, geen onnodige band-redraws/clear_surfaces en 24-punts knoppen\r\nSpeel je samen? 1.9 en 1.9.1 kunnen gewoon tegen elkaar.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.1/ShtaxBall-1.9.1.ipa",
+          "size": 29819765
+        },
+        {
           "version": "1.9",
           "buildVersion": "1.9",
           "date": "2026-12-29T00:37:14.936Z",
@@ -459,11 +467,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.9",
-      "versionDate": "2026-12-29T00:37:14.936Z",
-      "versionDescription": "- ANDROID 120 FPS: geen 60 Hz VSync-limiet of 48 fps-dips meer! Physics naar 60 ticks/sec en slimmere 3D-schaal op Android (ook Z Fold 8)\r\n- CUSTOM OPSTELLING GEFIXT: sleep een speler -> schakelt automatisch naar CUSTOM, wordt bij KLAAR echt opgeslagen en direct in het potje gebruikt (AFTRAP & DREAM SHTRIX)\r\n- CO-OP DUIDELIJKER: FIFA-stijl gekleurde pijltjes boven elke speler (geel, groen, paars, oranje — geen teamblauw/rood)\r\n- CO-OP PASSEN: past automatisch bij voorkeur naar je vriend (nooit naar jezelf)\r\n- CO-OP MOEILIJKHEID: kies MAKKELIJK t/m EXTREEM als je samen tegen bots speelt\r\n- KNOPPEN VERPLAATSEN: sleep DASH, PAS, MOVE en SCHIET zelf waar je wilt (Instellingen -> KNOPPEN VERPLAATSEN)\r\nSpeel je samen? Iedereen kan het beste updaten naar 1.9.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9/ShtaxBall-1.9.ipa",
-      "size": 29817907
+      "version": "1.9.1",
+      "versionDate": "2026-12-29T00:51:15.985Z",
+      "versionDescription": "- 120 FPS ECHT ONTGRENDELD: VSync stond in het Android/iOS-pakket zelf nog op 1; nu echt uit (vsync_mode=0) en max_physics_steps_per_frame echt op 4\r\n- 42% MINDER DRAW CALLS: zwarte outlines staan op mobiel uit tijdens het open spel (4v4: 410 -> 237, 7v7: 717 -> 414) en gaan tijdens filmpjes weer aan\r\n- HALVE ANIMATIE-CPU: anime-animatie \"op tweeën\" (60 Hz / 40 Hz voor achtergrondspelers; jij en de baldrager blijven altijd op volle snelheid)\r\n- LICHTER GRAS & SCHADUWEN: lichte grasshader zonder zware lus, vervangen door ovale schaduwschijfjes + geen losse allocaties per frame\r\n- ~65% MINDER PUBLIEK-OVERDRAW: veel minder discard-quads op mobiel (ook op Z Fold 8 & iPhone 14 Pro Max)\r\n- LICHTERE SNEEUW, HUD & BALSPOREN: minder sneeuwvlokken zonder dither-discard, geen onnodige band-redraws/clear_surfaces en 24-punts knoppen\r\nSpeel je samen? 1.9 en 1.9.1 kunnen gewoon tegen elkaar.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.1/ShtaxBall-1.9.1.ipa",
+      "size": 29819765
     }
   ],
   "news": []
