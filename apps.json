@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "1.9.2",
+          "buildVersion": "1.9.2",
+          "date": "2026-12-29T01:42:47.928Z",
+          "localizedDescription": "- FPS + FRAMETIJD (MS): linksboven zie je nu bijv. \"120 FPS · 5ms\" zodat je meteen ziet of het toestel of het spel de rem is\r\n- MAX FPS KEUZE: kies 60, 90 of 120 FPS in Instellingen (90 of 60 blijft koeler tegen Samsung 48 FPS-hittedips)\r\n- GEEN 120x/SEC SHADER-VERSPILLING MEER: bal, gras, kringen en stadion sturen alleen nog updates als er echt iets verandert\r\n- HALVE 2D-HUD BELASTING: aanraakknoppen en overlay hertekenen op mobiel op 60 Hz terwijl 3D gewoon op 120 FPS blijft lopen\r\n- KOELERE MOBIELE GPU: publiek zonder discard (Early-Z blijft aan), lichtere kringen, slimmere 3D-schaal (0.62 / 0.78 / 0.90) en triple buffering (swapchain=3)\r\n- IPHONE PROMOTION 120 HZ: CADisableMinimumFrameDurationOnPhone aangezet voor 120 Hz op iPhone Pro-modellen (zoals 14 Pro Max)\r\nSpeel je samen? 1.9, 1.9.1 en 1.9.2 kunnen gewoon tegen elkaar.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.2/ShtaxBall-1.9.2.ipa",
+          "size": 29821086
+        },
+        {
           "version": "1.9.1",
           "buildVersion": "1.9.1",
           "date": "2026-12-29T00:51:15.985Z",
@@ -467,11 +475,11 @@
           "size": 42934184
         }
       ],
-      "version": "1.9.1",
-      "versionDate": "2026-12-29T00:51:15.985Z",
-      "versionDescription": "- 120 FPS ECHT ONTGRENDELD: VSync stond in het Android/iOS-pakket zelf nog op 1; nu echt uit (vsync_mode=0) en max_physics_steps_per_frame echt op 4\r\n- 42% MINDER DRAW CALLS: zwarte outlines staan op mobiel uit tijdens het open spel (4v4: 410 -> 237, 7v7: 717 -> 414) en gaan tijdens filmpjes weer aan\r\n- HALVE ANIMATIE-CPU: anime-animatie \"op tweeën\" (60 Hz / 40 Hz voor achtergrondspelers; jij en de baldrager blijven altijd op volle snelheid)\r\n- LICHTER GRAS & SCHADUWEN: lichte grasshader zonder zware lus, vervangen door ovale schaduwschijfjes + geen losse allocaties per frame\r\n- ~65% MINDER PUBLIEK-OVERDRAW: veel minder discard-quads op mobiel (ook op Z Fold 8 & iPhone 14 Pro Max)\r\n- LICHTERE SNEEUW, HUD & BALSPOREN: minder sneeuwvlokken zonder dither-discard, geen onnodige band-redraws/clear_surfaces en 24-punts knoppen\r\nSpeel je samen? 1.9 en 1.9.1 kunnen gewoon tegen elkaar.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.1/ShtaxBall-1.9.1.ipa",
-      "size": 29819765
+      "version": "1.9.2",
+      "versionDate": "2026-12-29T01:42:47.928Z",
+      "versionDescription": "- FPS + FRAMETIJD (MS): linksboven zie je nu bijv. \"120 FPS · 5ms\" zodat je meteen ziet of het toestel of het spel de rem is\r\n- MAX FPS KEUZE: kies 60, 90 of 120 FPS in Instellingen (90 of 60 blijft koeler tegen Samsung 48 FPS-hittedips)\r\n- GEEN 120x/SEC SHADER-VERSPILLING MEER: bal, gras, kringen en stadion sturen alleen nog updates als er echt iets verandert\r\n- HALVE 2D-HUD BELASTING: aanraakknoppen en overlay hertekenen op mobiel op 60 Hz terwijl 3D gewoon op 120 FPS blijft lopen\r\n- KOELERE MOBIELE GPU: publiek zonder discard (Early-Z blijft aan), lichtere kringen, slimmere 3D-schaal (0.62 / 0.78 / 0.90) en triple buffering (swapchain=3)\r\n- IPHONE PROMOTION 120 HZ: CADisableMinimumFrameDurationOnPhone aangezet voor 120 Hz op iPhone Pro-modellen (zoals 14 Pro Max)\r\nSpeel je samen? 1.9, 1.9.1 en 1.9.2 kunnen gewoon tegen elkaar.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-1.9.2/ShtaxBall-1.9.2.ipa",
+      "size": 29821086
     }
   ],
   "news": []
