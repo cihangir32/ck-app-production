@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "2.1.1",
+          "buildVersion": "2.1.1",
+          "date": "2027-01-02T00:56:50.884Z",
+          "localizedDescription": "- KEEPEN MET CONTROLLER: kies LICHT of STERK met links of rechts, met een joystick of de d-pad\r\n- Je move en je hoek staan nu in twee aparte vakken. Goud is wat je nu moet kiezen\r\n- OEFENEN OP WINDOWS: verander SCHIETEN en AURA met 1 en 2, met d-pad omhoog en omlaag, of klik erop\r\n- Je kunt gewoon samen spelen met iemand die nog 2.1 heeft",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1.1/ShtaxBall-2.1.1.ipa",
+          "size": 35865351
+        },
+        {
           "version": "2.1",
           "buildVersion": "2.1",
           "date": "2027-01-02T00:41:00.031Z",
@@ -539,11 +547,11 @@
           "size": 42934184
         }
       ],
-      "version": "2.1",
-      "versionDate": "2027-01-02T00:41:00.031Z",
-      "versionDescription": "- NIEUW: NURI (DC). Wrench Toss, Oil Toss, Tunen, zijn auto als muur, en de ult VOLGAS\r\n- NIEUW: SAMISHMURDA. Bananenzwaard, slingeren aan een liaan, dolfijntaxi, scrollend keepen, en de ult SAYIN\r\n- SHTAX BALL OP WINDOWS, met controller. Wil je PlayStation-knoppen zien op een Xbox-controller? INSTELLINGEN > BESTURING\r\n- SAMEN SPELEN OPGEKNAPT: pauzeert iemand, dan staat het bij iedereen stil en speelt daarna iedereen gelijk verder\r\n- 2 TEGEN 2: je pass gaat standaard naar je echte maat, en nooit meer naar jezelf\r\n- Een potje blijft zichtbaar tot er vier spelers in zitten. Gaat er een weg, dan neemt de computer het over\r\nSpeel je samen? Dan moet iedereen 2.1 hebben.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1/ShtaxBall-2.1.ipa",
-      "size": 35863992
+      "version": "2.1.1",
+      "versionDate": "2027-01-02T00:56:50.884Z",
+      "versionDescription": "- KEEPEN MET CONTROLLER: kies LICHT of STERK met links of rechts, met een joystick of de d-pad\r\n- Je move en je hoek staan nu in twee aparte vakken. Goud is wat je nu moet kiezen\r\n- OEFENEN OP WINDOWS: verander SCHIETEN en AURA met 1 en 2, met d-pad omhoog en omlaag, of klik erop\r\n- Je kunt gewoon samen spelen met iemand die nog 2.1 heeft",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1.1/ShtaxBall-2.1.1.ipa",
+      "size": 35865351
     }
   ],
   "news": []
