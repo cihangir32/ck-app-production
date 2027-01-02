@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "2.1.3",
+          "buildVersion": "2.1.3",
+          "date": "2027-01-02T02:05:15.131Z",
+          "localizedDescription": "- WINDOWS: het spel werkt zichzelf nu bij. Log in, en klik op UPDATE KLAAR in het hoofdmenu\r\n- WINDOWS: het venster heet nu Shtax Ball, en na het installeren ververst Windows het logo\r\n- Je kunt gewoon samen spelen met iemand die nog 2.1, 2.1.1 of 2.1.2 heeft",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1.3/ShtaxBall-2.1.3.ipa",
+          "size": 35866481
+        },
+        {
           "version": "2.1.2",
           "buildVersion": "2.1.2",
           "date": "2027-01-02T01:06:42.051Z",
@@ -555,11 +563,11 @@
           "size": 42934184
         }
       ],
-      "version": "2.1.2",
-      "versionDate": "2027-01-02T01:06:42.051Z",
-      "versionDescription": "- DREAM SHTRIX: het menu bleef zichzelf verversen, zodat je niks kon. Dat is opgelost\r\n- ONLINE VIA TAILSCALE, zonder server: op Windows vindt het spel potjes van je vrienden vanzelf\r\n- Op een telefoon typ je het Tailscale-adres dat bij de maker in beeld staat\r\n- Je kunt gewoon samen spelen met iemand die nog 2.1 of 2.1.1 heeft",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1.2/ShtaxBall-2.1.2.ipa",
-      "size": 35865500
+      "version": "2.1.3",
+      "versionDate": "2027-01-02T02:05:15.131Z",
+      "versionDescription": "- WINDOWS: het spel werkt zichzelf nu bij. Log in, en klik op UPDATE KLAAR in het hoofdmenu\r\n- WINDOWS: het venster heet nu Shtax Ball, en na het installeren ververst Windows het logo\r\n- Je kunt gewoon samen spelen met iemand die nog 2.1, 2.1.1 of 2.1.2 heeft",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1.3/ShtaxBall-2.1.3.ipa",
+      "size": 35866481
     }
   ],
   "news": []
