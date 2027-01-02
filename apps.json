@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "2.1",
+          "buildVersion": "2.1",
+          "date": "2027-01-02T00:41:00.031Z",
+          "localizedDescription": "- NIEUW: NURI (DC). Wrench Toss, Oil Toss, Tunen, zijn auto als muur, en de ult VOLGAS\r\n- NIEUW: SAMISHMURDA. Bananenzwaard, slingeren aan een liaan, dolfijntaxi, scrollend keepen, en de ult SAYIN\r\n- SHTAX BALL OP WINDOWS, met controller. Wil je PlayStation-knoppen zien op een Xbox-controller? INSTELLINGEN > BESTURING\r\n- SAMEN SPELEN OPGEKNAPT: pauzeert iemand, dan staat het bij iedereen stil en speelt daarna iedereen gelijk verder\r\n- 2 TEGEN 2: je pass gaat standaard naar je echte maat, en nooit meer naar jezelf\r\n- Een potje blijft zichtbaar tot er vier spelers in zitten. Gaat er een weg, dan neemt de computer het over\r\nSpeel je samen? Dan moet iedereen 2.1 hebben.",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1/ShtaxBall-2.1.ipa",
+          "size": 35863992
+        },
+        {
           "version": "2.0.4",
           "buildVersion": "2.0.4",
           "date": "2026-12-29T21:52:44.191Z",
@@ -531,11 +539,11 @@
           "size": 42934184
         }
       ],
-      "version": "2.0.4",
-      "versionDate": "2026-12-29T21:52:44.191Z",
-      "versionDescription": "- PRODUCENT VOS-DRIBBEL MOVE: Producent heeft nu zijn echte 3D-vos (met muts!) als alternatieve dribbel-move! Om de beurt wisselt hij tussen ŞARJ BİTTİ en VOS! — hij poeft met oranje rook in de vos, sprint en springt langs de verdediger met de originele vos voice cue, en poeft weer terug\r\n- INCLUSIEF ALLE 2.0.3 UPDATES: rustiger verfijnd 2.0 game-design zonder overlap, Online standaard op WIFI + 1-tik SERVER toggle, 120 FPS, Dream Shtrix vriendenprofielen met teamkaarten en statistieken per gamemode\r\nSpeel je samen? 1.9 t/m 2.0.4 kunnen gewoon tegen elkaar.",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.0.4/ShtaxBall-2.0.4.ipa",
-      "size": 29823628
+      "version": "2.1",
+      "versionDate": "2027-01-02T00:41:00.031Z",
+      "versionDescription": "- NIEUW: NURI (DC). Wrench Toss, Oil Toss, Tunen, zijn auto als muur, en de ult VOLGAS\r\n- NIEUW: SAMISHMURDA. Bananenzwaard, slingeren aan een liaan, dolfijntaxi, scrollend keepen, en de ult SAYIN\r\n- SHTAX BALL OP WINDOWS, met controller. Wil je PlayStation-knoppen zien op een Xbox-controller? INSTELLINGEN > BESTURING\r\n- SAMEN SPELEN OPGEKNAPT: pauzeert iemand, dan staat het bij iedereen stil en speelt daarna iedereen gelijk verder\r\n- 2 TEGEN 2: je pass gaat standaard naar je echte maat, en nooit meer naar jezelf\r\n- Een potje blijft zichtbaar tot er vier spelers in zitten. Gaat er een weg, dan neemt de computer het over\r\nSpeel je samen? Dan moet iedereen 2.1 hebben.",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1/ShtaxBall-2.1.ipa",
+      "size": 35863992
     }
   ],
   "news": []
