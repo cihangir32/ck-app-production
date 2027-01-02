@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "2.2.1",
+          "buildVersion": "2.2.1",
+          "date": "2027-01-02T13:35:28.931Z",
+          "localizedDescription": "- Cio praat nu, met zijn eigen stem\r\n- Zijn ultimate heet voortaan BACK IN TIME\r\n- Samen spelen met iemand die nog 2.2 heeft kan gewoon",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.2.1/ShtaxBall-2.2.1.ipa",
+          "size": 37161346
+        },
+        {
           "version": "2.2",
           "buildVersion": "2.2",
           "date": "2027-01-02T04:59:38.119Z",
@@ -571,11 +579,11 @@
           "size": 42934184
         }
       ],
-      "version": "2.2",
-      "versionDate": "2027-01-02T04:59:38.119Z",
-      "versionDescription": "- NIEUW KARAKTER: Cio, met zonnebril en zijn eigen auto's\r\n- Schot PUNTO EVO, verdedigen E46, dribbel E87, keepen met VITAMINWATER of DRIE AUTO'S\r\n- ULTIMATE: LEVEN\r\n- WINDOWS: in de taakbalk en bij Alt-Tab staat nu het logo van Shtax Ball\r\n- Jullie moeten allemaal 2.2 hebben om samen te spelen",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.2/ShtaxBall-2.2.ipa",
-      "size": 36651621
+      "version": "2.2.1",
+      "versionDate": "2027-01-02T13:35:28.931Z",
+      "versionDescription": "- Cio praat nu, met zijn eigen stem\r\n- Zijn ultimate heet voortaan BACK IN TIME\r\n- Samen spelen met iemand die nog 2.2 heeft kan gewoon",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.2.1/ShtaxBall-2.2.1.ipa",
+      "size": 37161346
     }
   ],
   "news": []
