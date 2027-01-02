@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "2.2",
+          "buildVersion": "2.2",
+          "date": "2027-01-02T04:59:38.119Z",
+          "localizedDescription": "- NIEUW KARAKTER: Cio, met zonnebril en zijn eigen auto's\r\n- Schot PUNTO EVO, verdedigen E46, dribbel E87, keepen met VITAMINWATER of DRIE AUTO'S\r\n- ULTIMATE: LEVEN\r\n- WINDOWS: in de taakbalk en bij Alt-Tab staat nu het logo van Shtax Ball\r\n- Jullie moeten allemaal 2.2 hebben om samen te spelen",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.2/ShtaxBall-2.2.ipa",
+          "size": 36651621
+        },
+        {
           "version": "2.1.3",
           "buildVersion": "2.1.3",
           "date": "2027-01-02T02:05:15.131Z",
@@ -563,11 +571,11 @@
           "size": 42934184
         }
       ],
-      "version": "2.1.3",
-      "versionDate": "2027-01-02T02:05:15.131Z",
-      "versionDescription": "- WINDOWS: het spel werkt zichzelf nu bij. Log in, en klik op UPDATE KLAAR in het hoofdmenu\r\n- WINDOWS: het venster heet nu Shtax Ball, en na het installeren ververst Windows het logo\r\n- Je kunt gewoon samen spelen met iemand die nog 2.1, 2.1.1 of 2.1.2 heeft",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1.3/ShtaxBall-2.1.3.ipa",
-      "size": 35866481
+      "version": "2.2",
+      "versionDate": "2027-01-02T04:59:38.119Z",
+      "versionDescription": "- NIEUW KARAKTER: Cio, met zonnebril en zijn eigen auto's\r\n- Schot PUNTO EVO, verdedigen E46, dribbel E87, keepen met VITAMINWATER of DRIE AUTO'S\r\n- ULTIMATE: LEVEN\r\n- WINDOWS: in de taakbalk en bij Alt-Tab staat nu het logo van Shtax Ball\r\n- Jullie moeten allemaal 2.2 hebben om samen te spelen",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.2/ShtaxBall-2.2.ipa",
+      "size": 36651621
     }
   ],
   "news": []
