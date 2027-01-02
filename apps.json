@@ -339,6 +339,14 @@
       "tintColor": "#0f8a4a",
       "versions": [
         {
+          "version": "2.1.2",
+          "buildVersion": "2.1.2",
+          "date": "2027-01-02T01:06:42.051Z",
+          "localizedDescription": "- DREAM SHTRIX: het menu bleef zichzelf verversen, zodat je niks kon. Dat is opgelost\r\n- ONLINE VIA TAILSCALE, zonder server: op Windows vindt het spel potjes van je vrienden vanzelf\r\n- Op een telefoon typ je het Tailscale-adres dat bij de maker in beeld staat\r\n- Je kunt gewoon samen spelen met iemand die nog 2.1 of 2.1.1 heeft",
+          "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1.2/ShtaxBall-2.1.2.ipa",
+          "size": 35865500
+        },
+        {
           "version": "2.1.1",
           "buildVersion": "2.1.1",
           "date": "2027-01-02T00:56:50.884Z",
@@ -547,11 +555,11 @@
           "size": 42934184
         }
       ],
-      "version": "2.1.1",
-      "versionDate": "2027-01-02T00:56:50.884Z",
-      "versionDescription": "- KEEPEN MET CONTROLLER: kies LICHT of STERK met links of rechts, met een joystick of de d-pad\r\n- Je move en je hoek staan nu in twee aparte vakken. Goud is wat je nu moet kiezen\r\n- OEFENEN OP WINDOWS: verander SCHIETEN en AURA met 1 en 2, met d-pad omhoog en omlaag, of klik erop\r\n- Je kunt gewoon samen spelen met iemand die nog 2.1 heeft",
-      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1.1/ShtaxBall-2.1.1.ipa",
-      "size": 35865351
+      "version": "2.1.2",
+      "versionDate": "2027-01-02T01:06:42.051Z",
+      "versionDescription": "- DREAM SHTRIX: het menu bleef zichzelf verversen, zodat je niks kon. Dat is opgelost\r\n- ONLINE VIA TAILSCALE, zonder server: op Windows vindt het spel potjes van je vrienden vanzelf\r\n- Op een telefoon typ je het Tailscale-adres dat bij de maker in beeld staat\r\n- Je kunt gewoon samen spelen met iemand die nog 2.1 of 2.1.1 heeft",
+      "downloadURL": "https://github.com/cihangir32/ck-app-production/releases/download/ShtaxBall-2.1.2/ShtaxBall-2.1.2.ipa",
+      "size": 35865500
     }
   ],
   "news": []
